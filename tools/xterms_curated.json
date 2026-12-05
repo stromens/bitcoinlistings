@@ -1,0 +1,7012 @@
+{
+ "_doc": "Hand-checked product nouns for tools/build_xterms.py (12 languages). Multi-word forms are used for query phrases only. block = lang:form never used (\"*:\" any language).",
+ "concepts": {
+  "screw": {
+   "nl": [
+    "schroef",
+    "schroeven",
+    "houtdraadbout",
+    "houtdraadbouten",
+    "houtbout",
+    "houtbouten"
+   ],
+   "de": [
+    "schraube",
+    "schrauben"
+   ],
+   "fr": [
+    "vis"
+   ],
+   "es": [
+    "tornillo",
+    "tornillos"
+   ],
+   "it": [
+    "vite",
+    "viti"
+   ],
+   "pt": [
+    "parafuso",
+    "parafusos"
+   ],
+   "sv": [
+    "skruv",
+    "skruvar"
+   ],
+   "da": [
+    "skrue",
+    "skruer"
+   ],
+   "nb": [
+    "skrue",
+    "skruer"
+   ],
+   "fi": [
+    "ruuvi",
+    "ruuvit"
+   ],
+   "pl": [
+    "wkret",
+    "wkrety"
+   ],
+   "cs": [
+    "vrut",
+    "vruty",
+    "sroub",
+    "srouby"
+   ]
+  },
+  "bolt": {
+   "nl": [
+    "bout",
+    "bouten"
+   ],
+   "de": [
+    "bolzen",
+    "schraubenbolzen"
+   ],
+   "fr": [
+    "boulon",
+    "boulons"
+   ],
+   "es": [
+    "perno",
+    "pernos"
+   ],
+   "it": [
+    "bullone",
+    "bulloni"
+   ],
+   "pt": [
+    "parafuso sextavado"
+   ],
+   "sv": [
+    "bult",
+    "bultar"
+   ],
+   "da": [
+    "bolt",
+    "bolte"
+   ],
+   "nb": [
+    "bolt",
+    "bolter"
+   ],
+   "fi": [
+    "pultti",
+    "pultit"
+   ],
+   "pl": [
+    "sruba",
+    "sruby"
+   ]
+  },
+  "nut": {
+   "nl": [
+    "noot",
+    "noten"
+   ],
+   "de": [
+    "nuss",
+    "nusse"
+   ],
+   "fr": [
+    "noix"
+   ],
+   "es": [
+    "nuez",
+    "nueces"
+   ],
+   "it": [
+    "noce",
+    "noci"
+   ],
+   "pt": [
+    "noz",
+    "nozes"
+   ],
+   "sv": [
+    "not",
+    "notter"
+   ],
+   "da": [
+    "nod",
+    "nodder"
+   ],
+   "nb": [
+    "not",
+    "notter"
+   ],
+   "fi": [
+    "pahkina",
+    "pahkinat"
+   ],
+   "pl": [
+    "orzech",
+    "orzechy"
+   ],
+   "cs": [
+    "orech",
+    "orechy"
+   ]
+  },
+  "washer": {
+   "nl": [
+    "sluitring",
+    "sluitringen"
+   ],
+   "de": [
+    "unterlegscheibe",
+    "unterlegscheiben"
+   ],
+   "fr": [
+    "rondelle",
+    "rondelles"
+   ],
+   "es": [
+    "arandela",
+    "arandelas"
+   ],
+   "it": [
+    "rondella",
+    "rondelle"
+   ],
+   "pt": [
+    "anilha",
+    "anilhas"
+   ],
+   "sv": [
+    "bricka",
+    "brickor"
+   ],
+   "da": [
+    "spaendeskive",
+    "spaendeskiver"
+   ],
+   "nb": [
+    "skive",
+    "skiver"
+   ],
+   "fi": [
+    "aluslevy",
+    "aluslevyt"
+   ],
+   "pl": [
+    "podkladka",
+    "podkladki"
+   ],
+   "cs": [
+    "podlozka",
+    "podlozky"
+   ]
+  },
+  "nail": {
+   "nl": [
+    "spijker",
+    "spijkers"
+   ],
+   "de": [
+    "nagel",
+    "nagel"
+   ],
+   "fr": [
+    "clou",
+    "clous"
+   ],
+   "es": [
+    "clavo",
+    "clavos"
+   ],
+   "it": [
+    "chiodo",
+    "chiodi"
+   ],
+   "pt": [
+    "prego",
+    "pregos"
+   ],
+   "sv": [
+    "spik",
+    "spikar"
+   ],
+   "da": [
+    "som",
+    "somme"
+   ],
+   "nb": [
+    "spiker",
+    "spikere"
+   ],
+   "fi": [
+    "naula",
+    "naulat"
+   ],
+   "pl": [
+    "gwozdz",
+    "gwozdzie"
+   ],
+   "cs": [
+    "hrebik",
+    "hrebiky"
+   ]
+  },
+  "dowel": {
+   "nl": [
+    "plug",
+    "pluggen",
+    "deuvel",
+    "deuvels"
+   ],
+   "de": [
+    "dubel",
+    "dubel"
+   ],
+   "fr": [
+    "cheville",
+    "chevilles"
+   ],
+   "es": [
+    "taco",
+    "tacos"
+   ],
+   "it": [
+    "tassello",
+    "tasselli"
+   ],
+   "pt": [
+    "bucha",
+    "buchas"
+   ],
+   "sv": [
+    "plugg",
+    "pluggar"
+   ],
+   "da": [
+    "dyvel",
+    "dyvler"
+   ],
+   "nb": [
+    "plugg",
+    "plugger"
+   ],
+   "fi": [
+    "tulppa",
+    "tulpat"
+   ],
+   "pl": [
+    "kolek",
+    "kolki"
+   ],
+   "cs": [
+    "hmozdinka",
+    "hmozdinky"
+   ]
+  },
+  "hinge": {
+   "nl": [
+    "scharnier",
+    "scharnieren"
+   ],
+   "de": [
+    "scharnier",
+    "scharniere"
+   ],
+   "fr": [
+    "charniere",
+    "charnieres"
+   ],
+   "es": [
+    "bisagra",
+    "bisagras"
+   ],
+   "it": [
+    "cerniera",
+    "cerniere"
+   ],
+   "pt": [
+    "dobradica",
+    "dobradicas"
+   ],
+   "sv": [
+    "gangjarn"
+   ],
+   "da": [
+    "haengsel",
+    "haengsler"
+   ],
+   "nb": [
+    "hengsel",
+    "hengsler"
+   ],
+   "fi": [
+    "sarana",
+    "saranat"
+   ],
+   "pl": [
+    "zawias",
+    "zawiasy"
+   ],
+   "cs": [
+    "pant",
+    "panty"
+   ]
+  },
+  "bracket": {
+   "nl": [
+    "beugel",
+    "beugels"
+   ],
+   "de": [
+    "winkel",
+    "halterung"
+   ],
+   "fr": [
+    "equerre",
+    "equerres"
+   ],
+   "es": [
+    "escuadra",
+    "escuadras"
+   ],
+   "it": [
+    "staffa",
+    "staffe"
+   ],
+   "pt": [
+    "suporte",
+    "suportes"
+   ],
+   "sv": [
+    "vinkeljarn"
+   ],
+   "da": [
+    "vinkelbeslag"
+   ],
+   "nb": [
+    "vinkelbeslag"
+   ],
+   "fi": [
+    "kulmarauta"
+   ],
+   "pl": [
+    "katownik",
+    "katowniki"
+   ],
+   "cs": [
+    "uhelnik",
+    "uhelniky"
+   ]
+  },
+  "drill": {
+   "nl": [
+    "boormachine",
+    "boormachines"
+   ],
+   "de": [
+    "bohrmaschine",
+    "bohrmaschinen"
+   ],
+   "fr": [
+    "perceuse",
+    "perceuses"
+   ],
+   "es": [
+    "taladro",
+    "taladros"
+   ],
+   "it": [
+    "trapano",
+    "trapani"
+   ],
+   "pt": [
+    "berbequim"
+   ],
+   "sv": [
+    "borrmaskin",
+    "borrmaskiner"
+   ],
+   "da": [
+    "boremaskine",
+    "boremaskiner"
+   ],
+   "nb": [
+    "boremaskin",
+    "boremaskiner"
+   ],
+   "fi": [
+    "porakone",
+    "porakoneet"
+   ],
+   "pl": [
+    "wiertarka",
+    "wiertarki"
+   ],
+   "cs": [
+    "vrtacka",
+    "vrtacky"
+   ]
+  },
+  "drill bit": {
+   "nl": [
+    "boor",
+    "boren",
+    "boortje",
+    "boortjes"
+   ],
+   "de": [
+    "bohrer"
+   ],
+   "fr": [
+    "foret",
+    "forets"
+   ],
+   "es": [
+    "broca",
+    "brocas"
+   ],
+   "it": [
+    "punta da trapano"
+   ],
+   "pt": [
+    "broca"
+   ],
+   "sv": [
+    "borr",
+    "borrar"
+   ],
+   "da": [
+    "bor",
+    "bor"
+   ],
+   "nb": [
+    "bor",
+    "bor"
+   ],
+   "fi": [
+    "poranterä"
+   ],
+   "pl": [
+    "wiertlo",
+    "wiertla"
+   ],
+   "cs": [
+    "vrtak",
+    "vrtaky"
+   ]
+  },
+  "screwdriver": {
+   "nl": [
+    "schroevendraaier",
+    "schroevendraaiers"
+   ],
+   "de": [
+    "schraubendreher",
+    "schraubenzieher"
+   ],
+   "fr": [
+    "tournevis"
+   ],
+   "es": [
+    "destornillador",
+    "destornilladores"
+   ],
+   "it": [
+    "cacciavite",
+    "cacciaviti"
+   ],
+   "pt": [
+    "chave de fendas"
+   ],
+   "sv": [
+    "skruvmejsel",
+    "skruvmejslar"
+   ],
+   "da": [
+    "skruetraekker",
+    "skruetraekkere"
+   ],
+   "nb": [
+    "skrutrekker",
+    "skrutrekkere"
+   ],
+   "fi": [
+    "ruuvimeisseli"
+   ],
+   "pl": [
+    "wkretak",
+    "wkretaki"
+   ],
+   "cs": [
+    "sroubovak",
+    "sroubovaky"
+   ]
+  },
+  "hammer": {
+   "nl": [
+    "hamer",
+    "hamers"
+   ],
+   "de": [
+    "hammer"
+   ],
+   "fr": [
+    "marteau",
+    "marteaux"
+   ],
+   "es": [
+    "martillo",
+    "martillos"
+   ],
+   "it": [
+    "martello",
+    "martelli"
+   ],
+   "pt": [
+    "martelo",
+    "martelos"
+   ],
+   "sv": [
+    "hammare",
+    "hammare"
+   ],
+   "da": [
+    "hammer",
+    "hamre"
+   ],
+   "nb": [
+    "hammer",
+    "hammere"
+   ],
+   "fi": [
+    "vasara",
+    "vasarat"
+   ],
+   "pl": [
+    "mlotek",
+    "mlotki"
+   ],
+   "cs": [
+    "kladivo",
+    "kladiva"
+   ]
+  },
+  "saw": {
+   "nl": [
+    "zaag",
+    "zagen"
+   ],
+   "de": [
+    "sage",
+    "sagen"
+   ],
+   "fr": [
+    "scie",
+    "scies"
+   ],
+   "es": [
+    "sierra",
+    "sierras"
+   ],
+   "it": [
+    "sega",
+    "seghe"
+   ],
+   "pt": [
+    "serra",
+    "serras"
+   ],
+   "sv": [
+    "sag",
+    "sagar"
+   ],
+   "da": [
+    "sav",
+    "save"
+   ],
+   "nb": [
+    "sag",
+    "sager"
+   ],
+   "fi": [
+    "saha",
+    "sahat"
+   ],
+   "pl": [
+    "pila",
+    "pily"
+   ],
+   "cs": [
+    "pila",
+    "pily"
+   ]
+  },
+  "wrench": {
+   "nl": [
+    "moersleutel",
+    "moersleutels",
+    "steeksleutel",
+    "steeksleutels"
+   ],
+   "de": [
+    "schraubenschlussel",
+    "maulschlussel"
+   ],
+   "fr": [
+    "cle plate"
+   ],
+   "es": [
+    "llave inglesa"
+   ],
+   "it": [
+    "chiave inglese"
+   ],
+   "pt": [
+    "chave inglesa"
+   ],
+   "sv": [
+    "skiftnyckel"
+   ],
+   "da": [
+    "skruenogle"
+   ],
+   "nb": [
+    "skiftenokkel"
+   ],
+   "fi": [
+    "jakoavain"
+   ],
+   "pl": [
+    "klucz plaski"
+   ],
+   "cs": [
+    "klic"
+   ]
+  },
+  "pliers": {
+   "nl": [
+    "tang",
+    "tangen"
+   ],
+   "de": [
+    "zange",
+    "zangen"
+   ],
+   "fr": [
+    "pince",
+    "pinces"
+   ],
+   "es": [
+    "alicate",
+    "alicates"
+   ],
+   "it": [
+    "pinza",
+    "pinze"
+   ],
+   "pt": [
+    "alicate",
+    "alicates"
+   ],
+   "sv": [
+    "tang",
+    "tanger"
+   ],
+   "da": [
+    "tang",
+    "tange"
+   ],
+   "nb": [
+    "tang",
+    "tenger"
+   ],
+   "fi": [
+    "pihdit"
+   ],
+   "pl": [
+    "szczypce",
+    "kombinerki"
+   ],
+   "cs": [
+    "kleste"
+   ]
+  },
+  "ladder": {
+   "nl": [
+    "ladder",
+    "ladders",
+    "trap",
+    "trappen"
+   ],
+   "de": [
+    "leiter",
+    "leitern"
+   ],
+   "fr": [
+    "echelle",
+    "echelles"
+   ],
+   "es": [
+    "escalera",
+    "escaleras"
+   ],
+   "it": [
+    "scala",
+    "scale"
+   ],
+   "pt": [
+    "escada",
+    "escadas"
+   ],
+   "sv": [
+    "stege",
+    "stegar"
+   ],
+   "da": [
+    "stige",
+    "stiger"
+   ],
+   "nb": [
+    "stige",
+    "stiger"
+   ],
+   "fi": [
+    "tikkaat"
+   ],
+   "pl": [
+    "drabina",
+    "drabiny"
+   ],
+   "cs": [
+    "zebrik",
+    "zebriky"
+   ]
+  },
+  "glue": {
+   "nl": [
+    "lijm"
+   ],
+   "de": [
+    "kleber",
+    "klebstoff"
+   ],
+   "fr": [
+    "colle"
+   ],
+   "es": [
+    "pegamento",
+    "cola"
+   ],
+   "it": [
+    "colla"
+   ],
+   "pt": [
+    "cola"
+   ],
+   "sv": [
+    "lim"
+   ],
+   "da": [
+    "lim"
+   ],
+   "nb": [
+    "lim"
+   ],
+   "fi": [
+    "liima"
+   ],
+   "pl": [
+    "klej"
+   ],
+   "cs": [
+    "lepidlo"
+   ]
+  },
+  "paint": {
+   "nl": [
+    "verf"
+   ],
+   "de": [
+    "farbe",
+    "farben",
+    "wandfarbe"
+   ],
+   "fr": [
+    "peinture",
+    "peintures"
+   ],
+   "es": [
+    "pintura",
+    "pinturas"
+   ],
+   "it": [
+    "vernice",
+    "vernici"
+   ],
+   "pt": [
+    "tinta",
+    "tintas"
+   ],
+   "sv": [
+    "farg"
+   ],
+   "da": [
+    "maling"
+   ],
+   "nb": [
+    "maling"
+   ],
+   "fi": [
+    "maali"
+   ],
+   "pl": [
+    "farba",
+    "farby"
+   ],
+   "cs": [
+    "barva",
+    "barvy"
+   ]
+  },
+  "brush": {
+   "nl": [
+    "kwast",
+    "kwasten",
+    "borstel",
+    "borstels"
+   ],
+   "de": [
+    "pinsel",
+    "burste",
+    "bursten"
+   ],
+   "fr": [
+    "pinceau",
+    "pinceaux",
+    "brosse",
+    "brosses"
+   ],
+   "es": [
+    "brocha",
+    "brochas",
+    "cepillo",
+    "cepillos"
+   ],
+   "it": [
+    "pennello",
+    "pennelli",
+    "spazzola",
+    "spazzole"
+   ],
+   "pt": [
+    "pincel",
+    "pinceis",
+    "escova",
+    "escovas"
+   ],
+   "sv": [
+    "pensel",
+    "penslar",
+    "borste",
+    "borstar"
+   ],
+   "da": [
+    "pensel",
+    "pensler",
+    "borste",
+    "borster"
+   ],
+   "nb": [
+    "pensel",
+    "pensler",
+    "borste",
+    "borster"
+   ],
+   "fi": [
+    "sivellin",
+    "harja"
+   ],
+   "pl": [
+    "pedzel",
+    "pedzle",
+    "szczotka",
+    "szczotki"
+   ],
+   "cs": [
+    "stetec",
+    "stetce",
+    "kartac"
+   ]
+  },
+  "tape": {
+   "nl": [
+    "tape",
+    "plakband"
+   ],
+   "de": [
+    "klebeband"
+   ],
+   "fr": [
+    "ruban adhesif"
+   ],
+   "es": [
+    "cinta adhesiva"
+   ],
+   "it": [
+    "nastro adesivo"
+   ],
+   "pt": [
+    "fita adesiva"
+   ],
+   "sv": [
+    "tejp"
+   ],
+   "da": [
+    "tape"
+   ],
+   "nb": [
+    "teip"
+   ],
+   "fi": [
+    "teippi"
+   ],
+   "pl": [
+    "tasma klejaca"
+   ],
+   "cs": [
+    "lepici paska"
+   ]
+  },
+  "padlock": {
+   "nl": [
+    "hangslot",
+    "hangsloten"
+   ],
+   "de": [
+    "vorhangeschloss",
+    "vorhangschloss"
+   ],
+   "fr": [
+    "cadenas"
+   ],
+   "es": [
+    "candado",
+    "candados"
+   ],
+   "it": [
+    "lucchetto",
+    "lucchetti"
+   ],
+   "pt": [
+    "cadeado",
+    "cadeados"
+   ],
+   "sv": [
+    "hanglas"
+   ],
+   "da": [
+    "haengelas"
+   ],
+   "nb": [
+    "hengelas"
+   ],
+   "fi": [
+    "riippulukko"
+   ],
+   "pl": [
+    "klodka",
+    "klodki"
+   ],
+   "cs": [
+    "visaci zamek"
+   ]
+  },
+  "lock": {
+   "nl": [
+    "slot",
+    "sloten"
+   ],
+   "de": [
+    "schloss",
+    "schlosser"
+   ],
+   "fr": [
+    "serrure",
+    "serrures"
+   ],
+   "es": [
+    "cerradura",
+    "cerraduras"
+   ],
+   "it": [
+    "serratura",
+    "serrature"
+   ],
+   "pt": [
+    "fechadura",
+    "fechaduras"
+   ],
+   "sv": [
+    "las"
+   ],
+   "da": [
+    "las"
+   ],
+   "nb": [
+    "las"
+   ],
+   "fi": [
+    "lukko",
+    "lukot"
+   ],
+   "pl": [
+    "zamek",
+    "zamki"
+   ],
+   "cs": [
+    "zamek",
+    "zamky"
+   ]
+  },
+  "wheelbarrow": {
+   "nl": [
+    "kruiwagen",
+    "kruiwagens"
+   ],
+   "de": [
+    "schubkarre",
+    "schubkarren"
+   ],
+   "fr": [
+    "brouette",
+    "brouettes"
+   ],
+   "es": [
+    "carretilla",
+    "carretillas"
+   ],
+   "it": [
+    "carriola",
+    "carriole"
+   ],
+   "pt": [
+    "carrinho de mao"
+   ],
+   "sv": [
+    "skottkarra",
+    "skottkarror"
+   ],
+   "da": [
+    "trillebor"
+   ],
+   "nb": [
+    "trillebar"
+   ],
+   "fi": [
+    "kottikarry"
+   ],
+   "pl": [
+    "taczka",
+    "taczki"
+   ],
+   "cs": [
+    "kolecko",
+    "kolecka"
+   ]
+  },
+  "shovel": {
+   "nl": [
+    "schop",
+    "schoppen",
+    "spade",
+    "spades"
+   ],
+   "de": [
+    "schaufel",
+    "schaufeln",
+    "spaten"
+   ],
+   "fr": [
+    "pelle",
+    "pelles"
+   ],
+   "es": [
+    "pala",
+    "palas"
+   ],
+   "it": [
+    "pala",
+    "pale"
+   ],
+   "pt": [
+    "pa",
+    "pas"
+   ],
+   "sv": [
+    "spade",
+    "spadar",
+    "skyffel"
+   ],
+   "da": [
+    "skovl",
+    "skovle"
+   ],
+   "nb": [
+    "spade",
+    "spader"
+   ],
+   "fi": [
+    "lapio",
+    "lapiot"
+   ],
+   "pl": [
+    "lopata",
+    "lopaty"
+   ],
+   "cs": [
+    "lopata",
+    "lopaty"
+   ]
+  },
+  "rake": {
+   "nl": [
+    "hark",
+    "harken"
+   ],
+   "de": [
+    "rechen",
+    "harke"
+   ],
+   "fr": [
+    "rateau",
+    "rateaux"
+   ],
+   "es": [
+    "rastrillo",
+    "rastrillos"
+   ],
+   "it": [
+    "rastrello",
+    "rastrelli"
+   ],
+   "pt": [
+    "ancinho",
+    "ancinhos"
+   ],
+   "sv": [
+    "kratta",
+    "krattor"
+   ],
+   "da": [
+    "rive",
+    "river"
+   ],
+   "nb": [
+    "rake",
+    "raker"
+   ],
+   "fi": [
+    "harava",
+    "haravat"
+   ],
+   "pl": [
+    "grabie"
+   ],
+   "cs": [
+    "hrabe"
+   ]
+  },
+  "garden hose": {
+   "nl": [
+    "tuinslang",
+    "tuinslangen"
+   ],
+   "de": [
+    "gartenschlauch",
+    "gartenschlauche"
+   ],
+   "fr": [
+    "tuyau d arrosage"
+   ],
+   "es": [
+    "manguera",
+    "mangueras"
+   ],
+   "it": [
+    "tubo da giardino"
+   ],
+   "pt": [
+    "mangueira",
+    "mangueiras"
+   ],
+   "sv": [
+    "tradgardsslang"
+   ],
+   "da": [
+    "haveslange"
+   ],
+   "nb": [
+    "hageslange"
+   ],
+   "fi": [
+    "puutarhaletku"
+   ],
+   "pl": [
+    "waz ogrodowy"
+   ],
+   "cs": [
+    "zahradni hadice"
+   ]
+  },
+  "hose": {
+   "nl": [
+    "slang",
+    "slangen"
+   ],
+   "de": [
+    "schlauch",
+    "schlauche"
+   ],
+   "fr": [
+    "tuyau",
+    "tuyaux"
+   ],
+   "es": [
+    "manguera",
+    "mangueras"
+   ],
+   "it": [
+    "tubo flessibile"
+   ],
+   "pt": [
+    "mangueira"
+   ],
+   "sv": [
+    "slang",
+    "slangar"
+   ],
+   "da": [
+    "slange",
+    "slanger"
+   ],
+   "nb": [
+    "slange",
+    "slanger"
+   ],
+   "fi": [
+    "letku",
+    "letkut"
+   ],
+   "pl": [
+    "waz",
+    "weze"
+   ],
+   "cs": [
+    "hadice"
+   ]
+  },
+  "shed": {
+   "nl": [
+    "tuinhuis",
+    "tuinhuizen",
+    "tuinhuisje",
+    "schuur",
+    "schuren",
+    "berging"
+   ],
+   "de": [
+    "gartenhaus",
+    "gartenhauser",
+    "schuppen",
+    "geratehaus"
+   ],
+   "fr": [
+    "abri de jardin",
+    "cabanon",
+    "cabanons"
+   ],
+   "es": [
+    "caseta",
+    "casetas",
+    "cobertizo"
+   ],
+   "it": [
+    "casetta",
+    "casette"
+   ],
+   "pt": [
+    "casinha de jardim"
+   ],
+   "sv": [
+    "forrad",
+    "friggebod",
+    "tradgardsbod"
+   ],
+   "da": [
+    "redskabsskur",
+    "skur"
+   ],
+   "nb": [
+    "bod",
+    "boder"
+   ],
+   "fi": [
+    "vaja",
+    "vajat"
+   ],
+   "pl": [
+    "domek ogrodowy"
+   ],
+   "cs": [
+    "zahradni domek"
+   ]
+  },
+  "log cabin": {
+   "nl": [
+    "blokhut",
+    "blokhutten"
+   ],
+   "de": [
+    "blockhaus",
+    "blockhutte"
+   ],
+   "fr": [
+    "chalet"
+   ],
+   "es": [
+    "cabana de madera"
+   ],
+   "it": [
+    "casetta in legno"
+   ],
+   "pt": [
+    "cabana de madeira"
+   ],
+   "sv": [
+    "timmerstuga"
+   ],
+   "da": [
+    "bjaelkehytte"
+   ],
+   "nb": [
+    "tommerhytte"
+   ],
+   "fi": [
+    "hirsimokki"
+   ],
+   "pl": [
+    "domek z bali"
+   ],
+   "cs": [
+    "srub"
+   ]
+  },
+  "fence": {
+   "nl": [
+    "schutting",
+    "schuttingen",
+    "hek",
+    "hekken",
+    "hekwerk",
+    "omheining",
+    "tuinscherm",
+    "tuinschermen"
+   ],
+   "de": [
+    "zaun",
+    "zaune",
+    "gartenzaun"
+   ],
+   "fr": [
+    "cloture",
+    "clotures"
+   ],
+   "es": [
+    "valla",
+    "vallas",
+    "cerca"
+   ],
+   "it": [
+    "recinzione",
+    "recinzioni",
+    "staccionata"
+   ],
+   "pt": [
+    "cerca",
+    "cercas"
+   ],
+   "sv": [
+    "staket",
+    "stängsel",
+    "stangsel"
+   ],
+   "da": [
+    "hegn"
+   ],
+   "nb": [
+    "gjerde",
+    "gjerder"
+   ],
+   "fi": [
+    "aita",
+    "aidat"
+   ],
+   "pl": [
+    "ogrodzenie",
+    "plot"
+   ],
+   "cs": [
+    "plot",
+    "ploty"
+   ]
+  },
+  "gate": {
+   "nl": [
+    "poort",
+    "poorten"
+   ],
+   "de": [
+    "tor",
+    "gartentor"
+   ],
+   "fr": [
+    "portail",
+    "portails"
+   ],
+   "es": [
+    "puerta de jardin",
+    "porton"
+   ],
+   "it": [
+    "cancello",
+    "cancelli"
+   ],
+   "pt": [
+    "portao",
+    "portoes"
+   ],
+   "sv": [
+    "grind",
+    "grindar"
+   ],
+   "da": [
+    "laage",
+    "port"
+   ],
+   "nb": [
+    "port",
+    "porter"
+   ],
+   "fi": [
+    "portti",
+    "portit"
+   ],
+   "pl": [
+    "brama",
+    "bramy"
+   ],
+   "cs": [
+    "branka",
+    "branky"
+   ]
+  },
+  "plank": {
+   "nl": [
+    "plank",
+    "planken"
+   ],
+   "de": [
+    "brett",
+    "bretter",
+    "diele",
+    "dielen"
+   ],
+   "fr": [
+    "planche",
+    "planches"
+   ],
+   "es": [
+    "tabla",
+    "tablas",
+    "tablon",
+    "tablones"
+   ],
+   "it": [
+    "tavola",
+    "tavole",
+    "asse",
+    "assi"
+   ],
+   "pt": [
+    "tabua",
+    "tabuas"
+   ],
+   "sv": [
+    "planka",
+    "plankor"
+   ],
+   "da": [
+    "planke",
+    "planker"
+   ],
+   "nb": [
+    "planke",
+    "planker"
+   ],
+   "fi": [
+    "lankku",
+    "lankut"
+   ],
+   "pl": [
+    "deska",
+    "deski"
+   ],
+   "cs": [
+    "prkno",
+    "prkna"
+   ]
+  },
+  "beam": {
+   "nl": [
+    "balk",
+    "balken"
+   ],
+   "de": [
+    "balken",
+    "kantholz"
+   ],
+   "fr": [
+    "poutre",
+    "poutres"
+   ],
+   "es": [
+    "viga",
+    "vigas"
+   ],
+   "it": [
+    "trave",
+    "travi"
+   ],
+   "pt": [
+    "viga",
+    "vigas"
+   ],
+   "sv": [
+    "balk",
+    "balkar"
+   ],
+   "da": [
+    "bjaelke",
+    "bjaelker"
+   ],
+   "nb": [
+    "bjelke",
+    "bjelker"
+   ],
+   "fi": [
+    "palkki",
+    "palkit"
+   ],
+   "pl": [
+    "belka",
+    "belki"
+   ],
+   "cs": [
+    "tram",
+    "tramy"
+   ]
+  },
+  "post": {
+   "nl": [
+    "paal",
+    "palen"
+   ],
+   "de": [
+    "pfosten",
+    "pfahl"
+   ],
+   "fr": [
+    "poteau",
+    "poteaux"
+   ],
+   "es": [
+    "poste",
+    "postes"
+   ],
+   "it": [
+    "palo",
+    "pali"
+   ],
+   "pt": [
+    "poste",
+    "postes"
+   ],
+   "sv": [
+    "stolpe",
+    "stolpar"
+   ],
+   "da": [
+    "stolpe",
+    "stolper"
+   ],
+   "nb": [
+    "stolpe",
+    "stolper"
+   ],
+   "fi": [
+    "tolppa",
+    "tolpat"
+   ],
+   "pl": [
+    "slupek",
+    "slupki"
+   ],
+   "cs": [
+    "sloupek",
+    "sloupky"
+   ]
+  },
+  "decking": {
+   "nl": [
+    "vlonder",
+    "vlonderplank",
+    "vlonderplanken"
+   ],
+   "de": [
+    "terrassendiele",
+    "terrassendielen"
+   ],
+   "fr": [
+    "lame de terrasse",
+    "lames de terrasse"
+   ],
+   "es": [
+    "tarima exterior"
+   ],
+   "it": [
+    "decking"
+   ],
+   "pt": [
+    "deck"
+   ],
+   "sv": [
+    "trall",
+    "tralltrall"
+   ],
+   "da": [
+    "terrassebraedder"
+   ],
+   "nb": [
+    "terrassebord"
+   ],
+   "fi": [
+    "terassilauta"
+   ],
+   "pl": [
+    "deska tarasowa"
+   ],
+   "cs": [
+    "terasove prkno"
+   ]
+  },
+  "timber": {
+   "nl": [
+    "hout",
+    "timmerhout",
+    "tuinhout",
+    "steigerhout"
+   ],
+   "de": [
+    "holz",
+    "bauholz",
+    "schnittholz"
+   ],
+   "fr": [
+    "bois de construction"
+   ],
+   "es": [
+    "madera",
+    "maderas"
+   ],
+   "it": [
+    "legname",
+    "legno"
+   ],
+   "pt": [
+    "madeira"
+   ],
+   "sv": [
+    "virke",
+    "trä"
+   ],
+   "da": [
+    "tommer"
+   ],
+   "nb": [
+    "tommer",
+    "trelast"
+   ],
+   "fi": [
+    "puutavara"
+   ],
+   "pl": [
+    "drewno"
+   ],
+   "cs": [
+    "dřevo",
+    "drevo"
+   ]
+  },
+  "firewood": {
+   "nl": [
+    "brandhout",
+    "haardhout"
+   ],
+   "de": [
+    "brennholz",
+    "kaminholz"
+   ],
+   "fr": [
+    "bois de chauffage"
+   ],
+   "es": [
+    "lena"
+   ],
+   "it": [
+    "legna da ardere"
+   ],
+   "pt": [
+    "lenha"
+   ],
+   "sv": [
+    "ved"
+   ],
+   "da": [
+    "brande"
+   ],
+   "nb": [
+    "ved"
+   ],
+   "fi": [
+    "polttopuu",
+    "polttopuut"
+   ],
+   "pl": [
+    "drewno opalowe"
+   ],
+   "cs": [
+    "palivove drevo"
+   ]
+  },
+  "charcoal": {
+   "nl": [
+    "houtskool"
+   ],
+   "de": [
+    "holzkohle"
+   ],
+   "fr": [
+    "charbon de bois"
+   ],
+   "es": [
+    "carbon vegetal"
+   ],
+   "it": [
+    "carbonella"
+   ],
+   "pt": [
+    "carvao vegetal"
+   ],
+   "sv": [
+    "grillkol"
+   ],
+   "da": [
+    "trekul"
+   ],
+   "nb": [
+    "grillkull"
+   ],
+   "fi": [
+    "grillihiili"
+   ],
+   "pl": [
+    "wegiel drzewny"
+   ],
+   "cs": [
+    "drevene uhli"
+   ]
+  },
+  "barbecue": {
+   "nl": [
+    "barbecue",
+    "barbecues",
+    "bbq"
+   ],
+   "de": [
+    "grill",
+    "grills",
+    "grillgerat"
+   ],
+   "fr": [
+    "barbecue",
+    "barbecues"
+   ],
+   "es": [
+    "barbacoa",
+    "barbacoas"
+   ],
+   "it": [
+    "barbecue",
+    "griglia"
+   ],
+   "pt": [
+    "churrasqueira"
+   ],
+   "sv": [
+    "grill",
+    "grillar"
+   ],
+   "da": [
+    "grill"
+   ],
+   "nb": [
+    "grill"
+   ],
+   "fi": [
+    "grilli",
+    "grillit"
+   ],
+   "pl": [
+    "grill"
+   ],
+   "cs": [
+    "gril"
+   ]
+  },
+  "olive tree": {
+   "nl": [
+    "olijfboom",
+    "olijfbomen"
+   ],
+   "de": [
+    "olivenbaum",
+    "olivenbaume"
+   ],
+   "fr": [
+    "olivier",
+    "oliviers"
+   ],
+   "es": [
+    "olivo",
+    "olivos"
+   ],
+   "it": [
+    "ulivo",
+    "ulivi"
+   ],
+   "pt": [
+    "oliveira",
+    "oliveiras"
+   ],
+   "sv": [
+    "olivtrad"
+   ],
+   "da": [
+    "oliventrae"
+   ],
+   "nb": [
+    "oliventre"
+   ],
+   "fi": [
+    "oliivipuu"
+   ],
+   "pl": [
+    "drzewo oliwne"
+   ],
+   "cs": [
+    "olivovnik"
+   ]
+  },
+  "tree": {
+   "nl": [
+    "boom",
+    "bomen"
+   ],
+   "de": [
+    "baum",
+    "baume"
+   ],
+   "fr": [
+    "arbre",
+    "arbres"
+   ],
+   "es": [
+    "arbol",
+    "arboles"
+   ],
+   "it": [
+    "albero",
+    "alberi"
+   ],
+   "pt": [
+    "arvore",
+    "arvores"
+   ],
+   "sv": [
+    "trad"
+   ],
+   "da": [
+    "trae",
+    "traeer"
+   ],
+   "nb": [
+    "tre",
+    "traer"
+   ],
+   "fi": [
+    "puu",
+    "puut"
+   ],
+   "pl": [
+    "drzewo",
+    "drzewa"
+   ],
+   "cs": [
+    "strom",
+    "stromy"
+   ]
+  },
+  "plant": {
+   "nl": [
+    "plant",
+    "planten"
+   ],
+   "de": [
+    "pflanze",
+    "pflanzen"
+   ],
+   "fr": [
+    "plante",
+    "plantes"
+   ],
+   "es": [
+    "planta",
+    "plantas"
+   ],
+   "it": [
+    "pianta",
+    "piante"
+   ],
+   "pt": [
+    "planta",
+    "plantas"
+   ],
+   "sv": [
+    "vaxt",
+    "vaxter"
+   ],
+   "da": [
+    "plante",
+    "planter"
+   ],
+   "nb": [
+    "plante",
+    "planter"
+   ],
+   "fi": [
+    "kasvi",
+    "kasvit"
+   ],
+   "pl": [
+    "roslina",
+    "rosliny"
+   ],
+   "cs": [
+    "rostlina",
+    "rostliny"
+   ]
+  },
+  "flower pot": {
+   "nl": [
+    "bloempot",
+    "bloempotten",
+    "plantenbak",
+    "plantenbakken"
+   ],
+   "de": [
+    "blumentopf",
+    "blumentopfe",
+    "pflanzkubel"
+   ],
+   "fr": [
+    "pot de fleurs",
+    "jardiniere"
+   ],
+   "es": [
+    "maceta",
+    "macetas"
+   ],
+   "it": [
+    "vaso da fiori",
+    "fioriera"
+   ],
+   "pt": [
+    "vaso de flores"
+   ],
+   "sv": [
+    "blomkruka",
+    "kruka",
+    "krukor"
+   ],
+   "da": [
+    "urtepotte"
+   ],
+   "nb": [
+    "blomsterpotte"
+   ],
+   "fi": [
+    "kukkaruukku"
+   ],
+   "pl": [
+    "doniczka",
+    "doniczki"
+   ],
+   "cs": [
+    "kvetinac",
+    "kvetinace"
+   ]
+  },
+  "seed": {
+   "nl": [
+    "zaad",
+    "zaden"
+   ],
+   "de": [
+    "saatgut"
+   ],
+   "fr": [
+    "graine",
+    "graines"
+   ],
+   "es": [
+    "semilla",
+    "semillas"
+   ],
+   "it": [
+    "seme"
+   ],
+   "pt": [
+    "semente",
+    "sementes"
+   ],
+   "sv": [
+    "fro",
+    "froer"
+   ],
+   "da": [
+    "fro"
+   ],
+   "nb": [
+    "fro"
+   ],
+   "fi": [
+    "siemen",
+    "siemenet"
+   ],
+   "pl": [
+    "nasiona",
+    "nasienie"
+   ],
+   "cs": [
+    "semena",
+    "seminka"
+   ]
+  },
+  "fertilizer": {
+   "nl": [
+    "meststof",
+    "meststoffen",
+    "mest"
+   ],
+   "de": [
+    "dunger",
+    "dungemittel"
+   ],
+   "fr": [
+    "engrais"
+   ],
+   "es": [
+    "fertilizante",
+    "fertilizantes",
+    "abono"
+   ],
+   "it": [
+    "concime",
+    "concimi",
+    "fertilizzante"
+   ],
+   "pt": [
+    "fertilizante",
+    "adubo"
+   ],
+   "sv": [
+    "godsel",
+    "godningsmedel"
+   ],
+   "da": [
+    "godning"
+   ],
+   "nb": [
+    "gjodsel"
+   ],
+   "fi": [
+    "lannoite",
+    "lannoitteet"
+   ],
+   "pl": [
+    "nawoz",
+    "nawozy"
+   ],
+   "cs": [
+    "hnojivo",
+    "hnojiva"
+   ]
+  },
+  "soil": {
+   "nl": [
+    "potgrond",
+    "aarde"
+   ],
+   "de": [
+    "erde",
+    "blumenerde"
+   ],
+   "fr": [
+    "terreau"
+   ],
+   "es": [
+    "tierra",
+    "sustrato"
+   ],
+   "it": [
+    "terriccio"
+   ],
+   "pt": [
+    "terra",
+    "substrato"
+   ],
+   "sv": [
+    "jord",
+    "planteringsjord"
+   ],
+   "da": [
+    "jord",
+    "muld"
+   ],
+   "nb": [
+    "jord"
+   ],
+   "fi": [
+    "multa"
+   ],
+   "pl": [
+    "ziemia"
+   ],
+   "cs": [
+    "substrat",
+    "zemina"
+   ]
+  },
+  "lawn mower": {
+   "nl": [
+    "grasmaaier",
+    "grasmaaiers"
+   ],
+   "de": [
+    "rasenmaher"
+   ],
+   "fr": [
+    "tondeuse"
+   ],
+   "es": [
+    "cortacesped"
+   ],
+   "it": [
+    "tosaerba",
+    "tagliaerba"
+   ],
+   "pt": [
+    "cortador de relva"
+   ],
+   "sv": [
+    "grasklippare"
+   ],
+   "da": [
+    "plaeneklipper"
+   ],
+   "nb": [
+    "gressklipper"
+   ],
+   "fi": [
+    "ruohonleikkuri"
+   ],
+   "pl": [
+    "kosiarka"
+   ],
+   "cs": [
+    "sekacka"
+   ]
+  },
+  "tent": {
+   "nl": [
+    "tent",
+    "tenten"
+   ],
+   "de": [
+    "zelt",
+    "zelte"
+   ],
+   "fr": [
+    "tente",
+    "tentes"
+   ],
+   "es": [
+    "tienda de campana",
+    "carpa"
+   ],
+   "it": [
+    "tenda",
+    "tende"
+   ],
+   "pt": [
+    "tenda",
+    "barraca"
+   ],
+   "sv": [
+    "talt",
+    "talt"
+   ],
+   "da": [
+    "telt",
+    "telte"
+   ],
+   "nb": [
+    "telt",
+    "telt"
+   ],
+   "fi": [
+    "teltta",
+    "teltat"
+   ],
+   "pl": [
+    "namiot",
+    "namioty"
+   ],
+   "cs": [
+    "stan",
+    "stany"
+   ]
+  },
+  "sleeping bag": {
+   "nl": [
+    "slaapzak",
+    "slaapzakken"
+   ],
+   "de": [
+    "schlafsack",
+    "schlafsacke"
+   ],
+   "fr": [
+    "sac de couchage"
+   ],
+   "es": [
+    "saco de dormir"
+   ],
+   "it": [
+    "sacco a pelo"
+   ],
+   "pt": [
+    "saco de dormir"
+   ],
+   "sv": [
+    "sovsack",
+    "sovsackar"
+   ],
+   "da": [
+    "sovepose",
+    "soveposer"
+   ],
+   "nb": [
+    "sovepose",
+    "soveposer"
+   ],
+   "fi": [
+    "makuupussi"
+   ],
+   "pl": [
+    "spiwor",
+    "spiwory"
+   ],
+   "cs": [
+    "spacak",
+    "spacaky"
+   ]
+  },
+  "flashlight": {
+   "nl": [
+    "zaklamp",
+    "zaklampen"
+   ],
+   "de": [
+    "taschenlampe",
+    "taschenlampen"
+   ],
+   "fr": [
+    "lampe torche",
+    "lampe de poche"
+   ],
+   "es": [
+    "linterna",
+    "linternas"
+   ],
+   "it": [
+    "torcia",
+    "torce"
+   ],
+   "pt": [
+    "lanterna",
+    "lanternas"
+   ],
+   "sv": [
+    "ficklampa",
+    "ficklampor"
+   ],
+   "da": [
+    "lommelygte"
+   ],
+   "nb": [
+    "lommelykt"
+   ],
+   "fi": [
+    "taskulamppu"
+   ],
+   "pl": [
+    "latarka",
+    "latarki"
+   ],
+   "cs": [
+    "svitilna",
+    "baterka"
+   ]
+  },
+  "knife": {
+   "nl": [
+    "mes",
+    "messen"
+   ],
+   "de": [
+    "messer"
+   ],
+   "fr": [
+    "couteau",
+    "couteaux"
+   ],
+   "es": [
+    "cuchillo",
+    "cuchillos"
+   ],
+   "it": [
+    "coltello",
+    "coltelli"
+   ],
+   "pt": [
+    "faca",
+    "facas"
+   ],
+   "sv": [
+    "kniv",
+    "knivar"
+   ],
+   "da": [
+    "kniv",
+    "knive"
+   ],
+   "nb": [
+    "kniv",
+    "kniver"
+   ],
+   "fi": [
+    "veitsi",
+    "veitset"
+   ],
+   "pl": [
+    "noz",
+    "noze"
+   ],
+   "cs": [
+    "nuz",
+    "noze"
+   ]
+  },
+  "axe": {
+   "nl": [
+    "bijl",
+    "bijlen"
+   ],
+   "de": [
+    "axt",
+    "axte",
+    "beil"
+   ],
+   "fr": [
+    "hache",
+    "haches"
+   ],
+   "es": [
+    "hacha",
+    "hachas"
+   ],
+   "it": [
+    "ascia",
+    "asce"
+   ],
+   "pt": [
+    "machado",
+    "machados"
+   ],
+   "sv": [
+    "yxa",
+    "yxor"
+   ],
+   "da": [
+    "okse",
+    "okser"
+   ],
+   "nb": [
+    "oks",
+    "okser"
+   ],
+   "fi": [
+    "kirves",
+    "kirveet"
+   ],
+   "pl": [
+    "siekiera",
+    "siekiery"
+   ],
+   "cs": [
+    "sekera",
+    "sekery"
+   ]
+  },
+  "lamp": {
+   "nl": [
+    "lamp",
+    "lampen"
+   ],
+   "de": [
+    "lampe",
+    "lampen",
+    "leuchte",
+    "leuchten"
+   ],
+   "fr": [
+    "lampe",
+    "lampes"
+   ],
+   "es": [
+    "lampara",
+    "lamparas"
+   ],
+   "it": [
+    "lampada",
+    "lampade"
+   ],
+   "pt": [
+    "lampada",
+    "candeeiro"
+   ],
+   "sv": [
+    "lampa",
+    "lampor"
+   ],
+   "da": [
+    "lampe",
+    "lamper"
+   ],
+   "nb": [
+    "lampe",
+    "lamper"
+   ],
+   "fi": [
+    "lamppu",
+    "lamput",
+    "valaisin"
+   ],
+   "pl": [
+    "lampa",
+    "lampy"
+   ],
+   "cs": [
+    "lampa",
+    "lampy"
+   ]
+  },
+  "bulb": {
+   "nl": [
+    "lamp",
+    "peertje"
+   ],
+   "de": [
+    "gluhbirne",
+    "leuchtmittel"
+   ],
+   "fr": [
+    "ampoule",
+    "ampoules"
+   ],
+   "es": [
+    "bombilla",
+    "bombillas"
+   ],
+   "it": [
+    "lampadina",
+    "lampadine"
+   ],
+   "pt": [
+    "lampada"
+   ],
+   "sv": [
+    "glodlampa"
+   ],
+   "da": [
+    "paere"
+   ],
+   "nb": [
+    "lyspaere"
+   ],
+   "fi": [
+    "polttimo"
+   ],
+   "pl": [
+    "zarowka",
+    "zarowki"
+   ],
+   "cs": [
+    "zarovka",
+    "zarovky"
+   ]
+  },
+  "candle": {
+   "nl": [
+    "kaars",
+    "kaarsen"
+   ],
+   "de": [
+    "kerze",
+    "kerzen"
+   ],
+   "fr": [
+    "bougie",
+    "bougies"
+   ],
+   "es": [
+    "vela",
+    "velas"
+   ],
+   "it": [
+    "candela",
+    "candele"
+   ],
+   "pt": [
+    "vela",
+    "velas"
+   ],
+   "sv": [
+    "ljus"
+   ],
+   "da": [
+    "lys"
+   ],
+   "nb": [
+    "lys"
+   ],
+   "fi": [
+    "kynttila",
+    "kynttilat"
+   ],
+   "pl": [
+    "swieca",
+    "swiece",
+    "swieczka"
+   ],
+   "cs": [
+    "svicka",
+    "svicky"
+   ]
+  },
+  "chair": {
+   "nl": [
+    "stoel",
+    "stoelen"
+   ],
+   "de": [
+    "stuhl",
+    "stuhle"
+   ],
+   "fr": [
+    "chaise",
+    "chaises"
+   ],
+   "es": [
+    "silla",
+    "sillas"
+   ],
+   "it": [
+    "sedia",
+    "sedie"
+   ],
+   "pt": [
+    "cadeira",
+    "cadeiras"
+   ],
+   "sv": [
+    "stol",
+    "stolar"
+   ],
+   "da": [
+    "stol",
+    "stole"
+   ],
+   "nb": [
+    "stol",
+    "stoler"
+   ],
+   "fi": [
+    "tuoli",
+    "tuolit"
+   ],
+   "pl": [
+    "krzeslo",
+    "krzesla"
+   ],
+   "cs": [
+    "zidle"
+   ]
+  },
+  "table": {
+   "nl": [
+    "tafel",
+    "tafels"
+   ],
+   "de": [
+    "tisch",
+    "tische"
+   ],
+   "fr": [
+    "table",
+    "tables"
+   ],
+   "es": [
+    "mesa",
+    "mesas"
+   ],
+   "it": [
+    "tavolo",
+    "tavoli"
+   ],
+   "pt": [
+    "mesa",
+    "mesas"
+   ],
+   "sv": [
+    "bord"
+   ],
+   "da": [
+    "bord"
+   ],
+   "nb": [
+    "bord"
+   ],
+   "fi": [
+    "poyta",
+    "poydat"
+   ],
+   "pl": [
+    "stol",
+    "stoly"
+   ],
+   "cs": [
+    "stul",
+    "stoly"
+   ]
+  },
+  "sofa": {
+   "nl": [
+    "bank",
+    "banken",
+    "zetel",
+    "zetels"
+   ],
+   "de": [
+    "sofa",
+    "couch"
+   ],
+   "fr": [
+    "canape",
+    "canapes"
+   ],
+   "es": [
+    "sofa",
+    "sofas"
+   ],
+   "it": [
+    "divano",
+    "divani"
+   ],
+   "pt": [
+    "sofa",
+    "sofas"
+   ],
+   "sv": [
+    "soffa",
+    "soffor"
+   ],
+   "da": [
+    "sofa"
+   ],
+   "nb": [
+    "sofa"
+   ],
+   "fi": [
+    "sohva",
+    "sohvat"
+   ],
+   "pl": [
+    "sofa",
+    "kanapa"
+   ],
+   "cs": [
+    "pohovka"
+   ]
+  },
+  "bed": {
+   "nl": [
+    "bed",
+    "bedden"
+   ],
+   "de": [
+    "bett",
+    "betten"
+   ],
+   "fr": [
+    "lit",
+    "lits"
+   ],
+   "es": [
+    "cama",
+    "camas"
+   ],
+   "it": [
+    "letto",
+    "letti"
+   ],
+   "pt": [
+    "cama",
+    "camas"
+   ],
+   "sv": [
+    "sang",
+    "sangar"
+   ],
+   "da": [
+    "seng",
+    "senge"
+   ],
+   "nb": [
+    "seng",
+    "senger"
+   ],
+   "fi": [
+    "sanky",
+    "sangyt"
+   ],
+   "pl": [
+    "lozko",
+    "lozka"
+   ],
+   "cs": [
+    "postel",
+    "postele"
+   ]
+  },
+  "mattress": {
+   "nl": [
+    "matras",
+    "matrassen"
+   ],
+   "de": [
+    "matratze",
+    "matratzen"
+   ],
+   "fr": [
+    "matelas"
+   ],
+   "es": [
+    "colchon",
+    "colchones"
+   ],
+   "it": [
+    "materasso",
+    "materassi"
+   ],
+   "pt": [
+    "colchao",
+    "colchoes"
+   ],
+   "sv": [
+    "madrass",
+    "madrasser"
+   ],
+   "da": [
+    "madras",
+    "madrasser"
+   ],
+   "nb": [
+    "madrass",
+    "madrasser"
+   ],
+   "fi": [
+    "patja",
+    "patjat"
+   ],
+   "pl": [
+    "materac",
+    "materace"
+   ],
+   "cs": [
+    "matrace"
+   ]
+  },
+  "pillow": {
+   "nl": [
+    "kussen",
+    "kussens",
+    "hoofdkussen"
+   ],
+   "de": [
+    "kissen",
+    "kopfkissen"
+   ],
+   "fr": [
+    "oreiller",
+    "oreillers",
+    "coussin"
+   ],
+   "es": [
+    "almohada",
+    "almohadas",
+    "cojin"
+   ],
+   "it": [
+    "cuscino",
+    "cuscini"
+   ],
+   "pt": [
+    "travesseiro",
+    "almofada"
+   ],
+   "sv": [
+    "kudde",
+    "kuddar"
+   ],
+   "da": [
+    "pude",
+    "puder"
+   ],
+   "nb": [
+    "pute",
+    "puter"
+   ],
+   "fi": [
+    "tyyny",
+    "tyynyt"
+   ],
+   "pl": [
+    "poduszka",
+    "poduszki"
+   ],
+   "cs": [
+    "polstar",
+    "polstare"
+   ]
+  },
+  "blanket": {
+   "nl": [
+    "deken",
+    "dekens",
+    "plaid"
+   ],
+   "de": [
+    "decke",
+    "decken",
+    "kuscheldecke"
+   ],
+   "fr": [
+    "couverture",
+    "couvertures",
+    "plaid"
+   ],
+   "es": [
+    "manta",
+    "mantas"
+   ],
+   "it": [
+    "coperta",
+    "coperte"
+   ],
+   "pt": [
+    "cobertor",
+    "manta"
+   ],
+   "sv": [
+    "filt",
+    "filtar"
+   ],
+   "da": [
+    "taeppe"
+   ],
+   "nb": [
+    "teppe",
+    "pledd"
+   ],
+   "fi": [
+    "peitto",
+    "peitot"
+   ],
+   "pl": [
+    "koc",
+    "koce"
+   ],
+   "cs": [
+    "deka",
+    "deky"
+   ]
+  },
+  "towel": {
+   "nl": [
+    "handdoek",
+    "handdoeken"
+   ],
+   "de": [
+    "handtuch",
+    "handtucher"
+   ],
+   "fr": [
+    "serviette de bain"
+   ],
+   "es": [
+    "toalla",
+    "toallas"
+   ],
+   "it": [
+    "asciugamano",
+    "asciugamani"
+   ],
+   "pt": [
+    "toalha",
+    "toalhas"
+   ],
+   "sv": [
+    "handduk",
+    "handdukar"
+   ],
+   "da": [
+    "haandklaede"
+   ],
+   "nb": [
+    "handkle"
+   ],
+   "fi": [
+    "pyyhe",
+    "pyyhkeet"
+   ],
+   "pl": [
+    "recznik",
+    "reczniki"
+   ],
+   "cs": [
+    "rucnik",
+    "rucniky"
+   ]
+  },
+  "carpet": {
+   "nl": [
+    "tapijt",
+    "vloerkleed",
+    "vloerkleden"
+   ],
+   "de": [
+    "teppich",
+    "teppiche"
+   ],
+   "fr": [
+    "tapis"
+   ],
+   "es": [
+    "alfombra",
+    "alfombras"
+   ],
+   "it": [
+    "tappeto",
+    "tappeti"
+   ],
+   "pt": [
+    "tapete",
+    "tapetes"
+   ],
+   "sv": [
+    "matta",
+    "mattor"
+   ],
+   "da": [
+    "taeppe",
+    "taepper"
+   ],
+   "nb": [
+    "teppe",
+    "tepper"
+   ],
+   "fi": [
+    "matto",
+    "matot"
+   ],
+   "pl": [
+    "dywan",
+    "dywany"
+   ],
+   "cs": [
+    "koberec",
+    "koberce"
+   ]
+  },
+  "mirror": {
+   "nl": [
+    "spiegel",
+    "spiegels"
+   ],
+   "de": [
+    "spiegel"
+   ],
+   "fr": [
+    "miroir",
+    "miroirs"
+   ],
+   "es": [
+    "espejo",
+    "espejos"
+   ],
+   "it": [
+    "specchio",
+    "specchi"
+   ],
+   "pt": [
+    "espelho",
+    "espelhos"
+   ],
+   "sv": [
+    "spegel",
+    "speglar"
+   ],
+   "da": [
+    "spejl"
+   ],
+   "nb": [
+    "speil"
+   ],
+   "fi": [
+    "peili",
+    "peilit"
+   ],
+   "pl": [
+    "lustro",
+    "lustra"
+   ],
+   "cs": [
+    "zrcadlo",
+    "zrcadla"
+   ]
+  },
+  "curtain": {
+   "nl": [
+    "gordijn",
+    "gordijnen"
+   ],
+   "de": [
+    "vorhang",
+    "vorhange",
+    "gardine",
+    "gardinen"
+   ],
+   "fr": [
+    "rideau",
+    "rideaux"
+   ],
+   "es": [
+    "cortina",
+    "cortinas"
+   ],
+   "it": [
+    "tenda",
+    "tende"
+   ],
+   "pt": [
+    "cortina",
+    "cortinas"
+   ],
+   "sv": [
+    "gardin",
+    "gardiner"
+   ],
+   "da": [
+    "gardin",
+    "gardiner"
+   ],
+   "nb": [
+    "gardin",
+    "gardiner"
+   ],
+   "fi": [
+    "verho",
+    "verhot"
+   ],
+   "pl": [
+    "zaslona",
+    "zaslony",
+    "firana"
+   ],
+   "cs": [
+    "zaves",
+    "zavesy"
+   ]
+  },
+  "pan": {
+   "nl": [
+    "pan",
+    "pannen",
+    "koekenpan",
+    "koekenpannen"
+   ],
+   "de": [
+    "pfanne",
+    "pfannen",
+    "bratpfanne"
+   ],
+   "fr": [
+    "poele",
+    "poeles"
+   ],
+   "es": [
+    "sarten",
+    "sartenes"
+   ],
+   "it": [
+    "padella",
+    "padelle"
+   ],
+   "pt": [
+    "frigideira",
+    "frigideiras"
+   ],
+   "sv": [
+    "stekpanna",
+    "stekpannor"
+   ],
+   "da": [
+    "pande",
+    "pander"
+   ],
+   "nb": [
+    "panne",
+    "panner"
+   ],
+   "fi": [
+    "paistinpannu"
+   ],
+   "pl": [
+    "patelnia",
+    "patelnie"
+   ],
+   "cs": [
+    "panev",
+    "panve"
+   ]
+  },
+  "pot": {
+   "nl": [
+    "pan",
+    "pannen",
+    "kookpan"
+   ],
+   "de": [
+    "topf",
+    "topfe",
+    "kochtopf"
+   ],
+   "fr": [
+    "casserole",
+    "marmite"
+   ],
+   "es": [
+    "olla",
+    "ollas",
+    "cazuela"
+   ],
+   "it": [
+    "pentola",
+    "pentole"
+   ],
+   "pt": [
+    "panela",
+    "panelas"
+   ],
+   "sv": [
+    "kastrull",
+    "kastruller",
+    "gryta"
+   ],
+   "da": [
+    "gryde",
+    "gryder"
+   ],
+   "nb": [
+    "kjele",
+    "gryte"
+   ],
+   "fi": [
+    "kattila",
+    "kattilat"
+   ],
+   "pl": [
+    "garnek",
+    "garnki"
+   ],
+   "cs": [
+    "hrnec",
+    "hrnce"
+   ]
+  },
+  "kettle": {
+   "nl": [
+    "waterkoker",
+    "fluitketel"
+   ],
+   "de": [
+    "wasserkocher",
+    "kessel"
+   ],
+   "fr": [
+    "bouilloire"
+   ],
+   "es": [
+    "hervidor",
+    "tetera"
+   ],
+   "it": [
+    "bollitore"
+   ],
+   "pt": [
+    "chaleira"
+   ],
+   "sv": [
+    "vattenkokare"
+   ],
+   "da": [
+    "elkedel"
+   ],
+   "nb": [
+    "vannkoker"
+   ],
+   "fi": [
+    "vedenkeitin"
+   ],
+   "pl": [
+    "czajnik"
+   ],
+   "cs": [
+    "konvice",
+    "rychlovarna konvice"
+   ]
+  },
+  "mug": {
+   "nl": [
+    "mok",
+    "mokken"
+   ],
+   "de": [
+    "becher",
+    "tasse",
+    "tassen"
+   ],
+   "fr": [
+    "mug",
+    "tasse",
+    "tasses"
+   ],
+   "es": [
+    "taza",
+    "tazas"
+   ],
+   "it": [
+    "tazza",
+    "tazze"
+   ],
+   "pt": [
+    "caneca",
+    "canecas"
+   ],
+   "sv": [
+    "mugg",
+    "muggar"
+   ],
+   "da": [
+    "krus"
+   ],
+   "nb": [
+    "krus"
+   ],
+   "fi": [
+    "muki",
+    "mukit"
+   ],
+   "pl": [
+    "kubek",
+    "kubki"
+   ],
+   "cs": [
+    "hrnek",
+    "hrnky"
+   ]
+  },
+  "glass": {
+   "nl": [
+    "glas",
+    "glazen"
+   ],
+   "de": [
+    "glas",
+    "glaser"
+   ],
+   "fr": [
+    "verre",
+    "verres"
+   ],
+   "es": [
+    "vaso",
+    "vasos"
+   ],
+   "it": [
+    "bicchiere",
+    "bicchieri"
+   ],
+   "pt": [
+    "copo",
+    "copos"
+   ],
+   "sv": [
+    "glas"
+   ],
+   "da": [
+    "glas"
+   ],
+   "nb": [
+    "glass"
+   ],
+   "fi": [
+    "lasi",
+    "lasit"
+   ],
+   "pl": [
+    "szklanka",
+    "kieliszek"
+   ],
+   "cs": [
+    "sklenice"
+   ]
+  },
+  "bottle": {
+   "nl": [
+    "fles",
+    "flessen"
+   ],
+   "de": [
+    "flasche",
+    "flaschen"
+   ],
+   "fr": [
+    "bouteille",
+    "bouteilles"
+   ],
+   "es": [
+    "botella",
+    "botellas"
+   ],
+   "it": [
+    "bottiglia",
+    "bottiglie"
+   ],
+   "pt": [
+    "garrafa",
+    "garrafas"
+   ],
+   "sv": [
+    "flaska",
+    "flaskor"
+   ],
+   "da": [
+    "flaske",
+    "flasker"
+   ],
+   "nb": [
+    "flaske",
+    "flasker"
+   ],
+   "fi": [
+    "pullo",
+    "pullot"
+   ],
+   "pl": [
+    "butelka",
+    "butelki"
+   ],
+   "cs": [
+    "lahev",
+    "lahve"
+   ]
+  },
+  "plate": {
+   "nl": [
+    "bord",
+    "borden"
+   ],
+   "de": [
+    "teller"
+   ],
+   "fr": [
+    "assiette",
+    "assiettes"
+   ],
+   "es": [
+    "plato",
+    "platos"
+   ],
+   "it": [
+    "piatto",
+    "piatti"
+   ],
+   "pt": [
+    "prato",
+    "pratos"
+   ],
+   "sv": [
+    "tallrik",
+    "tallrikar"
+   ],
+   "da": [
+    "tallerken"
+   ],
+   "nb": [
+    "tallerken"
+   ],
+   "fi": [
+    "lautanen",
+    "lautaset"
+   ],
+   "pl": [
+    "talerz",
+    "talerze"
+   ],
+   "cs": [
+    "talir",
+    "talire"
+   ]
+  },
+  "cutting board": {
+   "nl": [
+    "snijplank",
+    "snijplanken"
+   ],
+   "de": [
+    "schneidebrett"
+   ],
+   "fr": [
+    "planche a decouper"
+   ],
+   "es": [
+    "tabla de cortar"
+   ],
+   "it": [
+    "tagliere"
+   ],
+   "pt": [
+    "tabua de cortar"
+   ],
+   "sv": [
+    "skarbrada"
+   ],
+   "da": [
+    "skaerebraet"
+   ],
+   "nb": [
+    "skjaerebrett"
+   ],
+   "fi": [
+    "leikkuulauta"
+   ],
+   "pl": [
+    "deska do krojenia"
+   ],
+   "cs": [
+    "prkenko"
+   ]
+  },
+  "coffee": {
+   "nl": [
+    "koffie"
+   ],
+   "de": [
+    "kaffee"
+   ],
+   "fr": [
+    "cafe"
+   ],
+   "es": [
+    "cafe"
+   ],
+   "it": [
+    "caffe"
+   ],
+   "pt": [
+    "cafe"
+   ],
+   "sv": [
+    "kaffe"
+   ],
+   "da": [
+    "kaffe"
+   ],
+   "nb": [
+    "kaffe"
+   ],
+   "fi": [
+    "kahvi"
+   ],
+   "pl": [
+    "kawa"
+   ],
+   "cs": [
+    "kava"
+   ]
+  },
+  "coffee bean": {
+   "nl": [
+    "koffieboon",
+    "koffiebonen"
+   ],
+   "de": [
+    "kaffeebohne",
+    "kaffeebohnen"
+   ],
+   "fr": [
+    "grain de cafe",
+    "grains de cafe"
+   ],
+   "es": [
+    "grano de cafe",
+    "granos de cafe"
+   ],
+   "it": [
+    "chicco di caffe",
+    "chicchi di caffe"
+   ],
+   "pt": [
+    "grao de cafe",
+    "graos de cafe"
+   ],
+   "sv": [
+    "kaffebona",
+    "kaffebonor"
+   ],
+   "da": [
+    "kaffebonne",
+    "kaffebonner"
+   ],
+   "nb": [
+    "kaffebonne",
+    "kaffebonner"
+   ],
+   "fi": [
+    "kahvipapu",
+    "kahvipavut"
+   ],
+   "pl": [
+    "ziarno kawy"
+   ],
+   "cs": [
+    "kavova zrna"
+   ]
+  },
+  "tea": {
+   "nl": [
+    "thee"
+   ],
+   "de": [
+    "tee"
+   ],
+   "fr": [
+    "the"
+   ],
+   "es": [
+    "te"
+   ],
+   "it": [
+    "te"
+   ],
+   "pt": [
+    "cha"
+   ],
+   "sv": [
+    "te"
+   ],
+   "da": [
+    "te"
+   ],
+   "nb": [
+    "te"
+   ],
+   "fi": [
+    "tee"
+   ],
+   "pl": [
+    "herbata"
+   ],
+   "cs": [
+    "caj"
+   ]
+  },
+  "honey": {
+   "nl": [
+    "honing"
+   ],
+   "de": [
+    "honig"
+   ],
+   "fr": [
+    "miel"
+   ],
+   "es": [
+    "miel"
+   ],
+   "it": [
+    "miele"
+   ],
+   "pt": [
+    "mel"
+   ],
+   "sv": [
+    "honung"
+   ],
+   "da": [
+    "honning"
+   ],
+   "nb": [
+    "honning"
+   ],
+   "fi": [
+    "hunaja"
+   ],
+   "pl": [
+    "miod"
+   ],
+   "cs": [
+    "med"
+   ]
+  },
+  "cheese": {
+   "nl": [
+    "kaas",
+    "kazen"
+   ],
+   "de": [
+    "kase"
+   ],
+   "fr": [
+    "fromage",
+    "fromages"
+   ],
+   "es": [
+    "queso",
+    "quesos"
+   ],
+   "it": [
+    "formaggio",
+    "formaggi"
+   ],
+   "pt": [
+    "queijo",
+    "queijos"
+   ],
+   "sv": [
+    "ost",
+    "ostar"
+   ],
+   "da": [
+    "ost",
+    "oste"
+   ],
+   "nb": [
+    "ost",
+    "oster"
+   ],
+   "fi": [
+    "juusto",
+    "juustot"
+   ],
+   "pl": [
+    "ser",
+    "sery"
+   ],
+   "cs": [
+    "syr",
+    "syry"
+   ]
+  },
+  "wine": {
+   "nl": [
+    "wijn",
+    "wijnen"
+   ],
+   "de": [
+    "wein",
+    "weine"
+   ],
+   "fr": [
+    "vin",
+    "vins"
+   ],
+   "es": [
+    "vino",
+    "vinos"
+   ],
+   "it": [
+    "vino",
+    "vini"
+   ],
+   "pt": [
+    "vinho",
+    "vinhos"
+   ],
+   "sv": [
+    "vin",
+    "viner"
+   ],
+   "da": [
+    "vin",
+    "vine"
+   ],
+   "nb": [
+    "vin",
+    "viner"
+   ],
+   "fi": [
+    "viini",
+    "viinit"
+   ],
+   "pl": [
+    "wino",
+    "wina"
+   ],
+   "cs": [
+    "vino",
+    "vina"
+   ]
+  },
+  "beer": {
+   "nl": [
+    "bier",
+    "bieren"
+   ],
+   "de": [
+    "bier",
+    "biere"
+   ],
+   "fr": [
+    "biere",
+    "bieres"
+   ],
+   "es": [
+    "cerveza",
+    "cervezas"
+   ],
+   "it": [
+    "birra",
+    "birre"
+   ],
+   "pt": [
+    "cerveja",
+    "cervejas"
+   ],
+   "sv": [
+    "ol"
+   ],
+   "da": [
+    "ol"
+   ],
+   "nb": [
+    "ol"
+   ],
+   "fi": [
+    "olut",
+    "oluet"
+   ],
+   "pl": [
+    "piwo",
+    "piwa"
+   ],
+   "cs": [
+    "pivo",
+    "piva"
+   ]
+  },
+  "chocolate": {
+   "nl": [
+    "chocolade",
+    "chocola"
+   ],
+   "de": [
+    "schokolade",
+    "schokoladen"
+   ],
+   "fr": [
+    "chocolat",
+    "chocolats"
+   ],
+   "es": [
+    "chocolate",
+    "chocolates"
+   ],
+   "it": [
+    "cioccolato",
+    "cioccolata"
+   ],
+   "pt": [
+    "chocolate"
+   ],
+   "sv": [
+    "choklad"
+   ],
+   "da": [
+    "chokolade"
+   ],
+   "nb": [
+    "sjokolade"
+   ],
+   "fi": [
+    "suklaa"
+   ],
+   "pl": [
+    "czekolada",
+    "czekolady"
+   ],
+   "cs": [
+    "cokolada",
+    "cokolady"
+   ]
+  },
+  "olive oil": {
+   "nl": [
+    "olijfolie"
+   ],
+   "de": [
+    "olivenol"
+   ],
+   "fr": [
+    "huile d olive"
+   ],
+   "es": [
+    "aceite de oliva"
+   ],
+   "it": [
+    "olio d oliva",
+    "olio di oliva"
+   ],
+   "pt": [
+    "azeite"
+   ],
+   "sv": [
+    "olivolja"
+   ],
+   "da": [
+    "olivenolie"
+   ],
+   "nb": [
+    "olivenolje"
+   ],
+   "fi": [
+    "oliivioljy"
+   ],
+   "pl": [
+    "oliwa",
+    "oliwa z oliwek"
+   ],
+   "cs": [
+    "olivovy olej"
+   ]
+  },
+  "oil": {
+   "nl": [
+    "olie",
+    "olien"
+   ],
+   "de": [
+    "ol",
+    "ole"
+   ],
+   "fr": [
+    "huile",
+    "huiles"
+   ],
+   "es": [
+    "aceite",
+    "aceites"
+   ],
+   "it": [
+    "olio",
+    "oli"
+   ],
+   "pt": [
+    "oleo",
+    "oleos"
+   ],
+   "sv": [
+    "olja",
+    "oljor"
+   ],
+   "da": [
+    "olie"
+   ],
+   "nb": [
+    "olje"
+   ],
+   "fi": [
+    "oljy"
+   ],
+   "pl": [
+    "olej",
+    "oleje"
+   ],
+   "cs": [
+    "olej",
+    "oleje"
+   ]
+  },
+  "salt": {
+   "nl": [
+    "zout"
+   ],
+   "de": [
+    "salz"
+   ],
+   "fr": [
+    "sel"
+   ],
+   "es": [
+    "sal"
+   ],
+   "it": [
+    "sale"
+   ],
+   "pt": [
+    "sal"
+   ],
+   "sv": [
+    "salt"
+   ],
+   "da": [
+    "salt"
+   ],
+   "nb": [
+    "salt"
+   ],
+   "fi": [
+    "suola"
+   ],
+   "pl": [
+    "sol"
+   ],
+   "cs": [
+    "sul"
+   ]
+  },
+  "pepper": {
+   "nl": [
+    "peper"
+   ],
+   "de": [
+    "pfeffer"
+   ],
+   "fr": [
+    "poivre"
+   ],
+   "es": [
+    "pimienta"
+   ],
+   "it": [
+    "pepe"
+   ],
+   "pt": [
+    "pimenta"
+   ],
+   "sv": [
+    "peppar"
+   ],
+   "da": [
+    "peber"
+   ],
+   "nb": [
+    "pepper"
+   ],
+   "fi": [
+    "pippuri"
+   ],
+   "pl": [
+    "pieprz"
+   ],
+   "cs": [
+    "pepr"
+   ]
+  },
+  "spice": {
+   "nl": [
+    "kruiden",
+    "specerij",
+    "specerijen"
+   ],
+   "de": [
+    "gewurz",
+    "gewurze"
+   ],
+   "fr": [
+    "epice",
+    "epices"
+   ],
+   "es": [
+    "especia",
+    "especias"
+   ],
+   "it": [
+    "spezia",
+    "spezie"
+   ],
+   "pt": [
+    "especiaria",
+    "especiarias",
+    "tempero"
+   ],
+   "sv": [
+    "krydda",
+    "kryddor"
+   ],
+   "da": [
+    "krydderi",
+    "krydderier"
+   ],
+   "nb": [
+    "krydder"
+   ],
+   "fi": [
+    "mauste",
+    "mausteet"
+   ],
+   "pl": [
+    "przyprawa",
+    "przyprawy"
+   ],
+   "cs": [
+    "koreni"
+   ]
+  },
+  "sauce": {
+   "nl": [
+    "saus",
+    "sauzen"
+   ],
+   "de": [
+    "sosse",
+    "sossen",
+    "sauce"
+   ],
+   "fr": [
+    "sauce",
+    "sauces"
+   ],
+   "es": [
+    "salsa",
+    "salsas"
+   ],
+   "it": [
+    "salsa",
+    "salse"
+   ],
+   "pt": [
+    "molho",
+    "molhos"
+   ],
+   "sv": [
+    "sas",
+    "saser"
+   ],
+   "da": [
+    "sauce",
+    "saucer"
+   ],
+   "nb": [
+    "saus",
+    "sauser"
+   ],
+   "fi": [
+    "kastike",
+    "kastikkeet"
+   ],
+   "pl": [
+    "sos",
+    "sosy"
+   ],
+   "cs": [
+    "omacka",
+    "omacky"
+   ]
+  },
+  "rice": {
+   "nl": [
+    "rijst"
+   ],
+   "de": [
+    "reis"
+   ],
+   "fr": [
+    "riz"
+   ],
+   "es": [
+    "arroz"
+   ],
+   "it": [
+    "riso"
+   ],
+   "pt": [
+    "arroz"
+   ],
+   "sv": [
+    "ris"
+   ],
+   "da": [
+    "ris"
+   ],
+   "nb": [
+    "ris"
+   ],
+   "fi": [
+    "riisi"
+   ],
+   "pl": [
+    "ryz"
+   ],
+   "cs": [
+    "ryze"
+   ]
+  },
+  "flour": {
+   "nl": [
+    "bloem",
+    "meel"
+   ],
+   "de": [
+    "mehl"
+   ],
+   "fr": [
+    "farine"
+   ],
+   "es": [
+    "harina"
+   ],
+   "it": [
+    "farina"
+   ],
+   "pt": [
+    "farinha"
+   ],
+   "sv": [
+    "mjol"
+   ],
+   "da": [
+    "mel"
+   ],
+   "nb": [
+    "mel"
+   ],
+   "fi": [
+    "jauho",
+    "jauhot"
+   ],
+   "pl": [
+    "maka"
+   ],
+   "cs": [
+    "mouka"
+   ]
+  },
+  "sugar": {
+   "nl": [
+    "suiker"
+   ],
+   "de": [
+    "zucker"
+   ],
+   "fr": [
+    "sucre"
+   ],
+   "es": [
+    "azucar"
+   ],
+   "it": [
+    "zucchero"
+   ],
+   "pt": [
+    "acucar"
+   ],
+   "sv": [
+    "socker"
+   ],
+   "da": [
+    "sukker"
+   ],
+   "nb": [
+    "sukker"
+   ],
+   "fi": [
+    "sokeri"
+   ],
+   "pl": [
+    "cukier"
+   ],
+   "cs": [
+    "cukr"
+   ]
+  },
+  "bread": {
+   "nl": [
+    "brood",
+    "broden"
+   ],
+   "de": [
+    "brot",
+    "brote"
+   ],
+   "fr": [
+    "pain",
+    "pains"
+   ],
+   "es": [
+    "pan",
+    "panes"
+   ],
+   "it": [
+    "pane"
+   ],
+   "pt": [
+    "pao",
+    "paes"
+   ],
+   "sv": [
+    "brod"
+   ],
+   "da": [
+    "brod"
+   ],
+   "nb": [
+    "brod"
+   ],
+   "fi": [
+    "leipa",
+    "leivat"
+   ],
+   "pl": [
+    "chleb"
+   ],
+   "cs": [
+    "chleba",
+    "chleb"
+   ]
+  },
+  "cookie": {
+   "nl": [
+    "koekje",
+    "koekjes"
+   ],
+   "de": [
+    "keks",
+    "kekse",
+    "platzchen"
+   ],
+   "fr": [
+    "biscuit",
+    "biscuits"
+   ],
+   "es": [
+    "galleta",
+    "galletas"
+   ],
+   "it": [
+    "biscotto",
+    "biscotti"
+   ],
+   "pt": [
+    "bolacha",
+    "bolachas",
+    "biscoito",
+    "biscoitos"
+   ],
+   "sv": [
+    "kaka",
+    "kakor"
+   ],
+   "da": [
+    "kage",
+    "kager"
+   ],
+   "nb": [
+    "kjeks"
+   ],
+   "fi": [
+    "keksi",
+    "keksit"
+   ],
+   "pl": [
+    "ciastko",
+    "ciastka"
+   ],
+   "cs": [
+    "susenka",
+    "susenky"
+   ]
+  },
+  "jam": {
+   "nl": [
+    "jam",
+    "confituur"
+   ],
+   "de": [
+    "marmelade",
+    "konfiture"
+   ],
+   "fr": [
+    "confiture",
+    "confitures"
+   ],
+   "es": [
+    "mermelada",
+    "mermeladas"
+   ],
+   "it": [
+    "marmellata",
+    "confettura"
+   ],
+   "pt": [
+    "geleia",
+    "compota"
+   ],
+   "sv": [
+    "sylt",
+    "marmelad"
+   ],
+   "da": [
+    "syltetoj",
+    "marmelade"
+   ],
+   "nb": [
+    "syltetoy"
+   ],
+   "fi": [
+    "hillo",
+    "hillot"
+   ],
+   "pl": [
+    "dzem",
+    "dzemy"
+   ],
+   "cs": [
+    "dzem",
+    "marmelada"
+   ]
+  },
+  "almond": {
+   "nl": [
+    "amandel",
+    "amandelen"
+   ],
+   "de": [
+    "mandel",
+    "mandeln"
+   ],
+   "fr": [
+    "amande",
+    "amandes"
+   ],
+   "es": [
+    "almendra",
+    "almendras"
+   ],
+   "it": [
+    "mandorla",
+    "mandorle"
+   ],
+   "pt": [
+    "amendoa",
+    "amendoas"
+   ],
+   "sv": [
+    "mandel",
+    "mandlar"
+   ],
+   "da": [
+    "mandel",
+    "mandler"
+   ],
+   "nb": [
+    "mandel",
+    "mandler"
+   ],
+   "fi": [
+    "manteli",
+    "mantelit"
+   ],
+   "pl": [
+    "migdal",
+    "migdaly"
+   ],
+   "cs": [
+    "mandle"
+   ]
+  },
+  "sausage": {
+   "nl": [
+    "worst",
+    "worsten"
+   ],
+   "de": [
+    "wurst",
+    "wurste",
+    "wurstchen"
+   ],
+   "fr": [
+    "saucisse",
+    "saucisses",
+    "saucisson"
+   ],
+   "es": [
+    "salchicha",
+    "salchichas",
+    "embutido"
+   ],
+   "it": [
+    "salsiccia",
+    "salsicce"
+   ],
+   "pt": [
+    "salsicha",
+    "linguica"
+   ],
+   "sv": [
+    "korv",
+    "korvar"
+   ],
+   "da": [
+    "polse",
+    "polser"
+   ],
+   "nb": [
+    "polse",
+    "polser"
+   ],
+   "fi": [
+    "makkara",
+    "makkarat"
+   ],
+   "pl": [
+    "kielbasa",
+    "kielbasy"
+   ],
+   "cs": [
+    "klobasa",
+    "klobasy"
+   ]
+  },
+  "ham": {
+   "nl": [
+    "ham"
+   ],
+   "de": [
+    "schinken"
+   ],
+   "fr": [
+    "jambon",
+    "jambons"
+   ],
+   "es": [
+    "jamon",
+    "jamones"
+   ],
+   "it": [
+    "prosciutto",
+    "prosciutti"
+   ],
+   "pt": [
+    "presunto",
+    "fiambre"
+   ],
+   "sv": [
+    "skinka"
+   ],
+   "da": [
+    "skinke"
+   ],
+   "nb": [
+    "skinke"
+   ],
+   "fi": [
+    "kinkku"
+   ],
+   "pl": [
+    "szynka",
+    "szynki"
+   ],
+   "cs": [
+    "sunka"
+   ]
+  },
+  "salmon": {
+   "nl": [
+    "zalm"
+   ],
+   "de": [
+    "lachs"
+   ],
+   "fr": [
+    "saumon"
+   ],
+   "es": [
+    "salmon"
+   ],
+   "it": [
+    "salmone"
+   ],
+   "pt": [
+    "salmao"
+   ],
+   "sv": [
+    "lax"
+   ],
+   "da": [
+    "laks"
+   ],
+   "nb": [
+    "laks"
+   ],
+   "fi": [
+    "lohi"
+   ],
+   "pl": [
+    "losos"
+   ],
+   "cs": [
+    "losos"
+   ]
+  },
+  "fish": {
+   "nl": [
+    "vis",
+    "vissen"
+   ],
+   "de": [
+    "fisch",
+    "fische"
+   ],
+   "fr": [
+    "poisson",
+    "poissons"
+   ],
+   "es": [
+    "pescado",
+    "pescados",
+    "pez"
+   ],
+   "it": [
+    "pesce",
+    "pesci"
+   ],
+   "pt": [
+    "peixe",
+    "peixes"
+   ],
+   "sv": [
+    "fisk",
+    "fiskar"
+   ],
+   "da": [
+    "fisk"
+   ],
+   "nb": [
+    "fisk"
+   ],
+   "fi": [
+    "kala",
+    "kalat"
+   ],
+   "pl": [
+    "ryba",
+    "ryby"
+   ],
+   "cs": [
+    "ryba",
+    "ryby"
+   ]
+  },
+  "meat": {
+   "nl": [
+    "vlees"
+   ],
+   "de": [
+    "fleisch"
+   ],
+   "fr": [
+    "viande",
+    "viandes"
+   ],
+   "es": [
+    "carne",
+    "carnes"
+   ],
+   "it": [
+    "carne",
+    "carni"
+   ],
+   "pt": [
+    "carne",
+    "carnes"
+   ],
+   "sv": [
+    "kott"
+   ],
+   "da": [
+    "kod"
+   ],
+   "nb": [
+    "kjott"
+   ],
+   "fi": [
+    "liha"
+   ],
+   "pl": [
+    "mieso"
+   ],
+   "cs": [
+    "maso"
+   ]
+  },
+  "egg": {
+   "nl": [
+    "ei",
+    "eieren"
+   ],
+   "de": [
+    "ei",
+    "eier"
+   ],
+   "fr": [
+    "oeuf",
+    "oeufs"
+   ],
+   "es": [
+    "huevo",
+    "huevos"
+   ],
+   "it": [
+    "uovo",
+    "uova"
+   ],
+   "pt": [
+    "ovo",
+    "ovos"
+   ],
+   "sv": [
+    "agg"
+   ],
+   "da": [
+    "aeg",
+    "aeg"
+   ],
+   "nb": [
+    "egg"
+   ],
+   "fi": [
+    "kananmuna",
+    "munat"
+   ],
+   "pl": [
+    "jajko",
+    "jajka"
+   ],
+   "cs": [
+    "vejce"
+   ]
+  },
+  "shoe": {
+   "nl": [
+    "schoen",
+    "schoenen"
+   ],
+   "de": [
+    "schuh",
+    "schuhe"
+   ],
+   "fr": [
+    "chaussure",
+    "chaussures"
+   ],
+   "es": [
+    "zapato",
+    "zapatos"
+   ],
+   "it": [
+    "scarpa",
+    "scarpe"
+   ],
+   "pt": [
+    "sapato",
+    "sapatos"
+   ],
+   "sv": [
+    "sko",
+    "skor"
+   ],
+   "da": [
+    "sko"
+   ],
+   "nb": [
+    "sko"
+   ],
+   "fi": [
+    "kenka",
+    "kengat"
+   ],
+   "pl": [
+    "but",
+    "buty"
+   ],
+   "cs": [
+    "bota",
+    "boty"
+   ]
+  },
+  "boot": {
+   "nl": [
+    "laars",
+    "laarzen"
+   ],
+   "de": [
+    "stiefel"
+   ],
+   "fr": [
+    "botte",
+    "bottes"
+   ],
+   "es": [
+    "bota",
+    "botas"
+   ],
+   "it": [
+    "stivale",
+    "stivali"
+   ],
+   "pt": [
+    "bota",
+    "botas"
+   ],
+   "sv": [
+    "stovel",
+    "stovlar"
+   ],
+   "da": [
+    "stovle",
+    "stovler"
+   ],
+   "nb": [
+    "stovel",
+    "stovler"
+   ],
+   "fi": [
+    "saapas",
+    "saappaat"
+   ],
+   "pl": [
+    "kozak",
+    "kozaki"
+   ],
+   "cs": [
+    "holinka",
+    "holinky"
+   ]
+  },
+  "sock": {
+   "nl": [
+    "sok",
+    "sokken"
+   ],
+   "de": [
+    "socke",
+    "socken"
+   ],
+   "fr": [
+    "chaussette",
+    "chaussettes"
+   ],
+   "es": [
+    "calcetin",
+    "calcetines"
+   ],
+   "it": [
+    "calzino",
+    "calzini"
+   ],
+   "pt": [
+    "meia",
+    "meias"
+   ],
+   "sv": [
+    "strumpa",
+    "strumpor"
+   ],
+   "da": [
+    "sok",
+    "sokker"
+   ],
+   "nb": [
+    "sokk",
+    "sokker"
+   ],
+   "fi": [
+    "sukka",
+    "sukat"
+   ],
+   "pl": [
+    "skarpeta",
+    "skarpety"
+   ],
+   "cs": [
+    "ponozka",
+    "ponozky"
+   ]
+  },
+  "jacket": {
+   "nl": [
+    "jas",
+    "jassen",
+    "jack",
+    "jasje"
+   ],
+   "de": [
+    "jacke",
+    "jacken"
+   ],
+   "fr": [
+    "veste",
+    "vestes",
+    "blouson"
+   ],
+   "es": [
+    "chaqueta",
+    "chaquetas"
+   ],
+   "it": [
+    "giacca",
+    "giacche",
+    "giubbotto"
+   ],
+   "pt": [
+    "casaco",
+    "jaqueta"
+   ],
+   "sv": [
+    "jacka",
+    "jackor"
+   ],
+   "da": [
+    "jakke",
+    "jakker"
+   ],
+   "nb": [
+    "jakke",
+    "jakker"
+   ],
+   "fi": [
+    "takki",
+    "takit"
+   ],
+   "pl": [
+    "kurtka",
+    "kurtki"
+   ],
+   "cs": [
+    "bunda",
+    "bundy"
+   ]
+  },
+  "trousers": {
+   "nl": [
+    "broek",
+    "broeken"
+   ],
+   "de": [
+    "hose",
+    "hosen"
+   ],
+   "fr": [
+    "pantalon",
+    "pantalons"
+   ],
+   "es": [
+    "pantalon",
+    "pantalones"
+   ],
+   "it": [
+    "pantaloni"
+   ],
+   "pt": [
+    "calca",
+    "calcas"
+   ],
+   "sv": [
+    "byxor",
+    "byxa"
+   ],
+   "da": [
+    "bukser"
+   ],
+   "nb": [
+    "bukse",
+    "bukser"
+   ],
+   "fi": [
+    "housut"
+   ],
+   "pl": [
+    "spodnie"
+   ],
+   "cs": [
+    "kalhoty"
+   ]
+  },
+  "shirt": {
+   "nl": [
+    "overhemd",
+    "shirt"
+   ],
+   "de": [
+    "hemd",
+    "hemden"
+   ],
+   "fr": [
+    "chemise",
+    "chemises"
+   ],
+   "es": [
+    "camisa",
+    "camisas"
+   ],
+   "it": [
+    "camicia",
+    "camicie"
+   ],
+   "pt": [
+    "camisa",
+    "camisas"
+   ],
+   "sv": [
+    "skjorta",
+    "skjortor"
+   ],
+   "da": [
+    "skjorte",
+    "skjorter"
+   ],
+   "nb": [
+    "skjorte",
+    "skjorter"
+   ],
+   "fi": [
+    "paita",
+    "paidat"
+   ],
+   "pl": [
+    "koszula",
+    "koszule"
+   ],
+   "cs": [
+    "kosile"
+   ]
+  },
+  "dress": {
+   "nl": [
+    "jurk",
+    "jurken"
+   ],
+   "de": [
+    "kleid",
+    "kleider"
+   ],
+   "fr": [
+    "robe",
+    "robes"
+   ],
+   "es": [
+    "vestido",
+    "vestidos"
+   ],
+   "it": [
+    "vestito",
+    "abito"
+   ],
+   "pt": [
+    "vestido",
+    "vestidos"
+   ],
+   "sv": [
+    "klanning",
+    "klanningar"
+   ],
+   "da": [
+    "kjole",
+    "kjoler"
+   ],
+   "nb": [
+    "kjole",
+    "kjoler"
+   ],
+   "fi": [
+    "mekko",
+    "mekot"
+   ],
+   "pl": [
+    "sukienka",
+    "sukienki"
+   ],
+   "cs": [
+    "saty",
+    "saticky"
+   ]
+  },
+  "skirt": {
+   "nl": [
+    "rok",
+    "rokken"
+   ],
+   "de": [
+    "rock",
+    "rocke"
+   ],
+   "fr": [
+    "jupe",
+    "jupes"
+   ],
+   "es": [
+    "falda",
+    "faldas"
+   ],
+   "it": [
+    "gonna",
+    "gonne"
+   ],
+   "pt": [
+    "saia",
+    "saias"
+   ],
+   "sv": [
+    "kjol",
+    "kjolar"
+   ],
+   "da": [
+    "nederdel"
+   ],
+   "nb": [
+    "skjort"
+   ],
+   "fi": [
+    "hame",
+    "hameet"
+   ],
+   "pl": [
+    "spodnica",
+    "spodnice"
+   ],
+   "cs": [
+    "sukne"
+   ]
+  },
+  "hat": {
+   "nl": [
+    "hoed",
+    "hoeden",
+    "pet",
+    "muts"
+   ],
+   "de": [
+    "hut",
+    "mutze",
+    "kappe"
+   ],
+   "fr": [
+    "chapeau",
+    "chapeaux",
+    "casquette"
+   ],
+   "es": [
+    "sombrero",
+    "gorra",
+    "gorro"
+   ],
+   "it": [
+    "cappello",
+    "cappelli"
+   ],
+   "pt": [
+    "chapeu",
+    "bone",
+    "gorro"
+   ],
+   "sv": [
+    "hatt",
+    "mossa",
+    "keps"
+   ],
+   "da": [
+    "hat",
+    "hue"
+   ],
+   "nb": [
+    "hatt",
+    "lue"
+   ],
+   "fi": [
+    "hattu",
+    "pipo"
+   ],
+   "pl": [
+    "czapka",
+    "kapelusz"
+   ],
+   "cs": [
+    "klobouk",
+    "cepice"
+   ]
+  },
+  "glove": {
+   "nl": [
+    "handschoen",
+    "handschoenen"
+   ],
+   "de": [
+    "handschuh",
+    "handschuhe"
+   ],
+   "fr": [
+    "gant",
+    "gants"
+   ],
+   "es": [
+    "guante",
+    "guantes"
+   ],
+   "it": [
+    "guanto",
+    "guanti"
+   ],
+   "pt": [
+    "luva",
+    "luvas"
+   ],
+   "sv": [
+    "handske",
+    "handskar"
+   ],
+   "da": [
+    "handske",
+    "handsker"
+   ],
+   "nb": [
+    "hanske",
+    "hansker"
+   ],
+   "fi": [
+    "kasine",
+    "kasineet"
+   ],
+   "pl": [
+    "rekawica",
+    "rekawice",
+    "rekawiczki"
+   ],
+   "cs": [
+    "rukavice"
+   ]
+  },
+  "scarf": {
+   "nl": [
+    "sjaal",
+    "sjaals"
+   ],
+   "de": [
+    "schal",
+    "schals"
+   ],
+   "fr": [
+    "echarpe",
+    "echarpes",
+    "foulard"
+   ],
+   "es": [
+    "bufanda",
+    "bufandas"
+   ],
+   "it": [
+    "sciarpa",
+    "sciarpe"
+   ],
+   "pt": [
+    "cachecol",
+    "lenco"
+   ],
+   "sv": [
+    "halsduk",
+    "sjal"
+   ],
+   "da": [
+    "halstorklaede"
+   ],
+   "nb": [
+    "skjerf"
+   ],
+   "fi": [
+    "huivi",
+    "kaulaliina"
+   ],
+   "pl": [
+    "szalik",
+    "szal"
+   ],
+   "cs": [
+    "sala",
+    "satek"
+   ]
+  },
+  "bag": {
+   "nl": [
+    "tas",
+    "tassen"
+   ],
+   "de": [
+    "tasche",
+    "taschen"
+   ],
+   "fr": [
+    "sac",
+    "sacs"
+   ],
+   "es": [
+    "bolsa",
+    "bolso",
+    "bolsos"
+   ],
+   "it": [
+    "borsa",
+    "borse"
+   ],
+   "pt": [
+    "bolsa",
+    "bolsas"
+   ],
+   "sv": [
+    "vaska",
+    "vaskor"
+   ],
+   "da": [
+    "taske",
+    "tasker"
+   ],
+   "nb": [
+    "veske",
+    "vesker"
+   ],
+   "fi": [
+    "laukku",
+    "laukut"
+   ],
+   "pl": [
+    "torba",
+    "torebka"
+   ],
+   "cs": [
+    "taska",
+    "kabelka"
+   ]
+  },
+  "backpack": {
+   "nl": [
+    "rugzak",
+    "rugzakken"
+   ],
+   "de": [
+    "rucksack",
+    "rucksacke"
+   ],
+   "fr": [
+    "sac a dos"
+   ],
+   "es": [
+    "mochila",
+    "mochilas"
+   ],
+   "it": [
+    "zaino",
+    "zaini"
+   ],
+   "pt": [
+    "mochila",
+    "mochilas"
+   ],
+   "sv": [
+    "ryggsack",
+    "ryggsackar"
+   ],
+   "da": [
+    "rygsaek"
+   ],
+   "nb": [
+    "ryggsekk"
+   ],
+   "fi": [
+    "reppu",
+    "reput"
+   ],
+   "pl": [
+    "plecak",
+    "plecaki"
+   ],
+   "cs": [
+    "batoh",
+    "batohy"
+   ]
+  },
+  "wallet": {
+   "nl": [
+    "portemonnee",
+    "portefeuille"
+   ],
+   "de": [
+    "geldborse",
+    "geldbeutel",
+    "portemonnaie"
+   ],
+   "fr": [
+    "portefeuille",
+    "porte monnaie"
+   ],
+   "es": [
+    "cartera",
+    "billetera"
+   ],
+   "it": [
+    "portafoglio",
+    "portafogli"
+   ],
+   "pt": [
+    "carteira",
+    "carteiras"
+   ],
+   "sv": [
+    "planbok",
+    "planbocker"
+   ],
+   "da": [
+    "pung"
+   ],
+   "nb": [
+    "lommebok"
+   ],
+   "fi": [
+    "lompakko"
+   ],
+   "pl": [
+    "portfel",
+    "portfele"
+   ],
+   "cs": [
+    "penezenka"
+   ]
+  },
+  "watch": {
+   "nl": [
+    "horloge",
+    "horloges"
+   ],
+   "de": [
+    "uhr",
+    "armbanduhr",
+    "uhren"
+   ],
+   "fr": [
+    "montre",
+    "montres"
+   ],
+   "es": [
+    "reloj",
+    "relojes"
+   ],
+   "it": [
+    "orologio",
+    "orologi"
+   ],
+   "pt": [
+    "relogio",
+    "relogios"
+   ],
+   "sv": [
+    "klocka",
+    "armbandsur"
+   ],
+   "da": [
+    "ur",
+    "armbandsur"
+   ],
+   "nb": [
+    "klokke",
+    "armbandsur"
+   ],
+   "fi": [
+    "kello",
+    "rannekello"
+   ],
+   "pl": [
+    "zegarek",
+    "zegarki"
+   ],
+   "cs": [
+    "hodinky"
+   ]
+  },
+  "ring": {
+   "nl": [
+    "ring",
+    "ringen"
+   ],
+   "de": [
+    "ring",
+    "ringe"
+   ],
+   "fr": [
+    "bague",
+    "bagues"
+   ],
+   "es": [
+    "anillo",
+    "anillos"
+   ],
+   "it": [
+    "anello",
+    "anelli"
+   ],
+   "pt": [
+    "anel",
+    "aneis"
+   ],
+   "sv": [
+    "ring",
+    "ringar"
+   ],
+   "da": [
+    "ring",
+    "ringe"
+   ],
+   "nb": [
+    "ring",
+    "ringer"
+   ],
+   "fi": [
+    "sormus",
+    "sormukset"
+   ],
+   "pl": [
+    "pierscionek",
+    "pierscionki"
+   ],
+   "cs": [
+    "prsten",
+    "prsteny"
+   ]
+  },
+  "necklace": {
+   "nl": [
+    "ketting",
+    "kettingen",
+    "halsketting"
+   ],
+   "de": [
+    "halskette",
+    "kette",
+    "collier"
+   ],
+   "fr": [
+    "collier",
+    "colliers"
+   ],
+   "es": [
+    "collar",
+    "collares"
+   ],
+   "it": [
+    "collana",
+    "collane"
+   ],
+   "pt": [
+    "colar",
+    "colares"
+   ],
+   "sv": [
+    "halsband"
+   ],
+   "da": [
+    "halskaede"
+   ],
+   "nb": [
+    "halskjede"
+   ],
+   "fi": [
+    "kaulakoru"
+   ],
+   "pl": [
+    "naszyjnik",
+    "naszyjniki"
+   ],
+   "cs": [
+    "nahrdelnik"
+   ]
+  },
+  "earring": {
+   "nl": [
+    "oorbel",
+    "oorbellen"
+   ],
+   "de": [
+    "ohrring",
+    "ohrringe"
+   ],
+   "fr": [
+    "boucle d oreille"
+   ],
+   "es": [
+    "pendiente",
+    "pendientes",
+    "arete",
+    "aretes"
+   ],
+   "it": [
+    "orecchino",
+    "orecchini"
+   ],
+   "pt": [
+    "brinco",
+    "brincos"
+   ],
+   "sv": [
+    "orhange",
+    "orhangen"
+   ],
+   "da": [
+    "orering",
+    "oreringe"
+   ],
+   "nb": [
+    "orepynt"
+   ],
+   "fi": [
+    "korvakoru",
+    "korvakorut"
+   ],
+   "pl": [
+    "kolczyk",
+    "kolczyki"
+   ],
+   "cs": [
+    "nausnice"
+   ]
+  },
+  "bracelet": {
+   "nl": [
+    "armband",
+    "armbanden"
+   ],
+   "de": [
+    "armband",
+    "armbander",
+    "armreif"
+   ],
+   "fr": [
+    "bracelet",
+    "bracelets"
+   ],
+   "es": [
+    "pulsera",
+    "pulseras"
+   ],
+   "it": [
+    "bracciale",
+    "braccialetto"
+   ],
+   "pt": [
+    "pulseira",
+    "pulseiras"
+   ],
+   "sv": [
+    "armband"
+   ],
+   "da": [
+    "armband"
+   ],
+   "nb": [
+    "armband"
+   ],
+   "fi": [
+    "rannekoru"
+   ],
+   "pl": [
+    "bransoletka",
+    "bransoletki"
+   ],
+   "cs": [
+    "naramek"
+   ]
+  },
+  "pendant": {
+   "nl": [
+    "hanger",
+    "hangers"
+   ],
+   "de": [
+    "anhanger"
+   ],
+   "fr": [
+    "pendentif",
+    "pendentifs"
+   ],
+   "es": [
+    "colgante",
+    "colgantes"
+   ],
+   "it": [
+    "ciondolo",
+    "ciondoli"
+   ],
+   "pt": [
+    "pingente",
+    "pingentes"
+   ],
+   "sv": [
+    "hange",
+    "hangen"
+   ],
+   "da": [
+    "vedhaeng"
+   ],
+   "nb": [
+    "anheng"
+   ],
+   "fi": [
+    "riipus",
+    "riipukset"
+   ],
+   "pl": [
+    "wisiorek",
+    "wisiorki"
+   ],
+   "cs": [
+    "privesek",
+    "privesky"
+   ]
+  },
+  "book": {
+   "nl": [
+    "boek",
+    "boeken"
+   ],
+   "de": [
+    "buch",
+    "bucher"
+   ],
+   "fr": [
+    "livre",
+    "livres"
+   ],
+   "es": [
+    "libro",
+    "libros"
+   ],
+   "it": [
+    "libro",
+    "libri"
+   ],
+   "pt": [
+    "livro",
+    "livros"
+   ],
+   "sv": [
+    "bok",
+    "bocker"
+   ],
+   "da": [
+    "bog",
+    "boger"
+   ],
+   "nb": [
+    "bok",
+    "boker"
+   ],
+   "fi": [
+    "kirja",
+    "kirjat"
+   ],
+   "pl": [
+    "ksiazka",
+    "ksiazki"
+   ],
+   "cs": [
+    "kniha",
+    "knihy"
+   ]
+  },
+  "toy": {
+   "nl": [
+    "speelgoed"
+   ],
+   "de": [
+    "spielzeug",
+    "spielzeuge"
+   ],
+   "fr": [
+    "jouet",
+    "jouets"
+   ],
+   "es": [
+    "juguete",
+    "juguetes"
+   ],
+   "it": [
+    "giocattolo",
+    "giocattoli"
+   ],
+   "pt": [
+    "brinquedo",
+    "brinquedos"
+   ],
+   "sv": [
+    "leksak",
+    "leksaker"
+   ],
+   "da": [
+    "legetoj"
+   ],
+   "nb": [
+    "leketoy"
+   ],
+   "fi": [
+    "lelu",
+    "lelut"
+   ],
+   "pl": [
+    "zabawka",
+    "zabawki"
+   ],
+   "cs": [
+    "hracka",
+    "hracky"
+   ]
+  },
+  "game": {
+   "nl": [
+    "spel",
+    "spellen"
+   ],
+   "de": [
+    "spiel",
+    "spiele"
+   ],
+   "fr": [
+    "jeu",
+    "jeux"
+   ],
+   "es": [
+    "juego",
+    "juegos"
+   ],
+   "it": [
+    "gioco",
+    "giochi"
+   ],
+   "pt": [
+    "jogo",
+    "jogos"
+   ],
+   "sv": [
+    "spel"
+   ],
+   "da": [
+    "spil"
+   ],
+   "nb": [
+    "spill"
+   ],
+   "fi": [
+    "peli",
+    "pelit"
+   ],
+   "pl": [
+    "gra",
+    "gry"
+   ],
+   "cs": [
+    "hra",
+    "hry"
+   ]
+  },
+  "bicycle": {
+   "nl": [
+    "fiets",
+    "fietsen"
+   ],
+   "de": [
+    "fahrrad",
+    "fahrrader"
+   ],
+   "fr": [
+    "velo",
+    "velos",
+    "bicyclette"
+   ],
+   "es": [
+    "bicicleta",
+    "bicicletas"
+   ],
+   "it": [
+    "bicicletta",
+    "biciclette"
+   ],
+   "pt": [
+    "bicicleta",
+    "bicicletas"
+   ],
+   "sv": [
+    "cykel",
+    "cyklar"
+   ],
+   "da": [
+    "cykel",
+    "cykler"
+   ],
+   "nb": [
+    "sykkel",
+    "sykler"
+   ],
+   "fi": [
+    "polkupyora"
+   ],
+   "pl": [
+    "rower",
+    "rowery"
+   ],
+   "cs": [
+    "kolo",
+    "jizdni kolo"
+   ]
+  },
+  "helmet": {
+   "nl": [
+    "helm",
+    "helmen"
+   ],
+   "de": [
+    "helm",
+    "helme"
+   ],
+   "fr": [
+    "casque",
+    "casques"
+   ],
+   "es": [
+    "casco",
+    "cascos"
+   ],
+   "it": [
+    "casco",
+    "caschi"
+   ],
+   "pt": [
+    "capacete",
+    "capacetes"
+   ],
+   "sv": [
+    "hjalm",
+    "hjalmar"
+   ],
+   "da": [
+    "hjelm"
+   ],
+   "nb": [
+    "hjelm"
+   ],
+   "fi": [
+    "kypara",
+    "kyparat"
+   ],
+   "pl": [
+    "kask",
+    "kaski"
+   ],
+   "cs": [
+    "helma",
+    "prilba"
+   ]
+  },
+  "battery": {
+   "nl": [
+    "batterij",
+    "batterijen",
+    "accu",
+    "accus"
+   ],
+   "de": [
+    "batterie",
+    "batterien",
+    "akku",
+    "akkus"
+   ],
+   "fr": [
+    "batterie",
+    "batteries"
+   ],
+   "es": [
+    "bateria",
+    "baterias",
+    "pila",
+    "pilas"
+   ],
+   "it": [
+    "batteria",
+    "batterie",
+    "pila"
+   ],
+   "pt": [
+    "bateria",
+    "baterias",
+    "pilha"
+   ],
+   "sv": [
+    "batteri",
+    "batterier"
+   ],
+   "da": [
+    "batteri",
+    "batterier"
+   ],
+   "nb": [
+    "batteri",
+    "batterier"
+   ],
+   "fi": [
+    "akku",
+    "paristo"
+   ],
+   "pl": [
+    "bateria",
+    "baterie",
+    "akumulator"
+   ],
+   "cs": [
+    "baterie",
+    "akumulator"
+   ]
+  },
+  "charger": {
+   "nl": [
+    "oplader",
+    "opladers",
+    "lader"
+   ],
+   "de": [
+    "ladegerat",
+    "ladegerate"
+   ],
+   "fr": [
+    "chargeur",
+    "chargeurs"
+   ],
+   "es": [
+    "cargador",
+    "cargadores"
+   ],
+   "it": [
+    "caricatore",
+    "caricabatterie"
+   ],
+   "pt": [
+    "carregador",
+    "carregadores"
+   ],
+   "sv": [
+    "laddare"
+   ],
+   "da": [
+    "oplader"
+   ],
+   "nb": [
+    "lader"
+   ],
+   "fi": [
+    "laturi",
+    "laturit"
+   ],
+   "pl": [
+    "ladowarka",
+    "ladowarki"
+   ],
+   "cs": [
+    "nabijecka",
+    "nabijecky"
+   ]
+  },
+  "cable": {
+   "nl": [
+    "kabel",
+    "kabels"
+   ],
+   "de": [
+    "kabel"
+   ],
+   "fr": [
+    "cable",
+    "cables"
+   ],
+   "es": [
+    "cable",
+    "cables"
+   ],
+   "it": [
+    "cavo",
+    "cavi"
+   ],
+   "pt": [
+    "cabo",
+    "cabos"
+   ],
+   "sv": [
+    "kabel",
+    "kablar"
+   ],
+   "da": [
+    "kabel",
+    "kabler"
+   ],
+   "nb": [
+    "kabel",
+    "kabler"
+   ],
+   "fi": [
+    "kaapeli",
+    "kaapelit"
+   ],
+   "pl": [
+    "kabel",
+    "kable",
+    "przewod"
+   ],
+   "cs": [
+    "kabel",
+    "kabely"
+   ]
+  },
+  "headphones": {
+   "nl": [
+    "koptelefoon",
+    "koptelefoons",
+    "hoofdtelefoon"
+   ],
+   "de": [
+    "kopfhorer"
+   ],
+   "fr": [
+    "casque audio",
+    "ecouteurs"
+   ],
+   "es": [
+    "auriculares",
+    "cascos"
+   ],
+   "it": [
+    "cuffie",
+    "auricolari"
+   ],
+   "pt": [
+    "fones de ouvido",
+    "auscultadores"
+   ],
+   "sv": [
+    "horlurar"
+   ],
+   "da": [
+    "hovedtelefoner"
+   ],
+   "nb": [
+    "hodetelefoner"
+   ],
+   "fi": [
+    "kuulokkeet"
+   ],
+   "pl": [
+    "sluchawki"
+   ],
+   "cs": [
+    "sluchatka"
+   ]
+  },
+  "speaker": {
+   "nl": [
+    "luidspreker",
+    "luidsprekers",
+    "speaker",
+    "speakers"
+   ],
+   "de": [
+    "lautsprecher"
+   ],
+   "fr": [
+    "enceinte",
+    "enceintes",
+    "haut parleur"
+   ],
+   "es": [
+    "altavoz",
+    "altavoces"
+   ],
+   "it": [
+    "altoparlante",
+    "altoparlanti",
+    "cassa"
+   ],
+   "pt": [
+    "alto falante",
+    "coluna"
+   ],
+   "sv": [
+    "hogtalare"
+   ],
+   "da": [
+    "hojttaler",
+    "hojttalere"
+   ],
+   "nb": [
+    "hoyttaler",
+    "hoyttalere"
+   ],
+   "fi": [
+    "kaiutin",
+    "kaiuttimet"
+   ],
+   "pl": [
+    "glosnik",
+    "glosniki"
+   ],
+   "cs": [
+    "reproduktor",
+    "reproduktory"
+   ]
+  },
+  "keyboard": {
+   "nl": [
+    "toetsenbord",
+    "toetsenborden"
+   ],
+   "de": [
+    "tastatur",
+    "tastaturen"
+   ],
+   "fr": [
+    "clavier",
+    "claviers"
+   ],
+   "es": [
+    "teclado",
+    "teclados"
+   ],
+   "it": [
+    "tastiera",
+    "tastiere"
+   ],
+   "pt": [
+    "teclado",
+    "teclados"
+   ],
+   "sv": [
+    "tangentbord"
+   ],
+   "da": [
+    "tastatur"
+   ],
+   "nb": [
+    "tastatur"
+   ],
+   "fi": [
+    "nappaimisto"
+   ],
+   "pl": [
+    "klawiatura",
+    "klawiatury"
+   ],
+   "cs": [
+    "klavesnice"
+   ]
+  },
+  "mouse": {
+   "nl": [
+    "muis",
+    "muizen"
+   ],
+   "de": [
+    "maus",
+    "mause"
+   ],
+   "fr": [
+    "souris"
+   ],
+   "es": [
+    "raton",
+    "ratones"
+   ],
+   "it": [
+    "mouse"
+   ],
+   "pt": [
+    "rato"
+   ],
+   "sv": [
+    "datormus"
+   ],
+   "da": [
+    "mus"
+   ],
+   "nb": [
+    "mus"
+   ],
+   "fi": [
+    "hiiri"
+   ],
+   "pl": [
+    "mysz",
+    "myszka"
+   ],
+   "cs": [
+    "mys",
+    "mysi"
+   ]
+  },
+  "screen": {
+   "nl": [
+    "scherm",
+    "schermen"
+   ],
+   "de": [
+    "bildschirm",
+    "display"
+   ],
+   "fr": [
+    "ecran",
+    "ecrans"
+   ],
+   "es": [
+    "pantalla",
+    "pantallas"
+   ],
+   "it": [
+    "schermo",
+    "schermi"
+   ],
+   "pt": [
+    "ecra",
+    "tela"
+   ],
+   "sv": [
+    "skarm",
+    "skarmar"
+   ],
+   "da": [
+    "skaerm"
+   ],
+   "nb": [
+    "skjerm"
+   ],
+   "fi": [
+    "naytto",
+    "naytot"
+   ],
+   "pl": [
+    "ekran",
+    "ekrany"
+   ],
+   "cs": [
+    "obrazovka",
+    "displej"
+   ]
+  },
+  "phone": {
+   "nl": [
+    "telefoon",
+    "telefoons",
+    "mobiel"
+   ],
+   "de": [
+    "telefon",
+    "handy"
+   ],
+   "fr": [
+    "telephone",
+    "portable"
+   ],
+   "es": [
+    "telefono",
+    "movil"
+   ],
+   "it": [
+    "telefono",
+    "cellulare"
+   ],
+   "pt": [
+    "telefone",
+    "telemovel",
+    "celular"
+   ],
+   "sv": [
+    "telefon",
+    "mobil"
+   ],
+   "da": [
+    "telefon",
+    "mobil"
+   ],
+   "nb": [
+    "telefon",
+    "mobil"
+   ],
+   "fi": [
+    "puhelin",
+    "kannykka"
+   ],
+   "pl": [
+    "telefon",
+    "komorka"
+   ],
+   "cs": [
+    "telefon",
+    "mobil"
+   ]
+  },
+  "camera": {
+   "nl": [
+    "camera",
+    "fotocamera"
+   ],
+   "de": [
+    "kamera",
+    "fotokamera"
+   ],
+   "fr": [
+    "appareil photo"
+   ],
+   "es": [
+    "camara",
+    "camaras"
+   ],
+   "it": [
+    "fotocamera",
+    "macchina fotografica"
+   ],
+   "pt": [
+    "camera",
+    "maquina fotografica"
+   ],
+   "sv": [
+    "kamera"
+   ],
+   "da": [
+    "kamera"
+   ],
+   "nb": [
+    "kamera"
+   ],
+   "fi": [
+    "kamera"
+   ],
+   "pl": [
+    "aparat",
+    "kamera"
+   ],
+   "cs": [
+    "fotoaparat",
+    "kamera"
+   ]
+  },
+  "printer": {
+   "nl": [
+    "printer",
+    "printers"
+   ],
+   "de": [
+    "drucker"
+   ],
+   "fr": [
+    "imprimante",
+    "imprimantes"
+   ],
+   "es": [
+    "impresora",
+    "impresoras"
+   ],
+   "it": [
+    "stampante",
+    "stampanti"
+   ],
+   "pt": [
+    "impressora",
+    "impressoras"
+   ],
+   "sv": [
+    "skrivare"
+   ],
+   "da": [
+    "printer"
+   ],
+   "nb": [
+    "skriver"
+   ],
+   "fi": [
+    "tulostin"
+   ],
+   "pl": [
+    "drukarka",
+    "drukarki"
+   ],
+   "cs": [
+    "tiskarna"
+   ]
+  },
+  "solar panel": {
+   "nl": [
+    "zonnepaneel",
+    "zonnepanelen"
+   ],
+   "de": [
+    "solarmodul",
+    "solarmodule",
+    "solarpanel",
+    "solarpanele"
+   ],
+   "fr": [
+    "panneau solaire",
+    "panneaux solaires"
+   ],
+   "es": [
+    "panel solar",
+    "paneles solares"
+   ],
+   "it": [
+    "pannello solare",
+    "pannelli solari"
+   ],
+   "pt": [
+    "painel solar",
+    "paineis solares"
+   ],
+   "sv": [
+    "solpanel",
+    "solpaneler"
+   ],
+   "da": [
+    "solpanel",
+    "solpaneler"
+   ],
+   "nb": [
+    "solcellepanel"
+   ],
+   "fi": [
+    "aurinkopaneeli"
+   ],
+   "pl": [
+    "panel sloneczny",
+    "panele sloneczne"
+   ],
+   "cs": [
+    "solarni panel"
+   ]
+  },
+  "soap": {
+   "nl": [
+    "zeep"
+   ],
+   "de": [
+    "seife",
+    "seifen"
+   ],
+   "fr": [
+    "savon",
+    "savons"
+   ],
+   "es": [
+    "jabon",
+    "jabones"
+   ],
+   "it": [
+    "sapone",
+    "saponi"
+   ],
+   "pt": [
+    "sabonete",
+    "sabao"
+   ],
+   "sv": [
+    "tval"
+   ],
+   "da": [
+    "saebe"
+   ],
+   "nb": [
+    "sape"
+   ],
+   "fi": [
+    "saippua"
+   ],
+   "pl": [
+    "mydlo"
+   ],
+   "cs": [
+    "mydlo"
+   ]
+  },
+  "perfume": {
+   "nl": [
+    "parfum",
+    "parfums"
+   ],
+   "de": [
+    "parfum",
+    "parfums"
+   ],
+   "fr": [
+    "parfum",
+    "parfums"
+   ],
+   "es": [
+    "perfume",
+    "perfumes"
+   ],
+   "it": [
+    "profumo",
+    "profumi"
+   ],
+   "pt": [
+    "perfume",
+    "perfumes"
+   ],
+   "sv": [
+    "parfym"
+   ],
+   "da": [
+    "parfume"
+   ],
+   "nb": [
+    "parfyme"
+   ],
+   "fi": [
+    "hajuvesi"
+   ],
+   "pl": [
+    "perfumy"
+   ],
+   "cs": [
+    "parfem"
+   ]
+  },
+  "toothbrush": {
+   "nl": [
+    "tandenborstel",
+    "tandenborstels"
+   ],
+   "de": [
+    "zahnburste",
+    "zahnbursten"
+   ],
+   "fr": [
+    "brosse a dents"
+   ],
+   "es": [
+    "cepillo de dientes"
+   ],
+   "it": [
+    "spazzolino"
+   ],
+   "pt": [
+    "escova de dentes"
+   ],
+   "sv": [
+    "tandborste"
+   ],
+   "da": [
+    "tandborste"
+   ],
+   "nb": [
+    "tannborste"
+   ],
+   "fi": [
+    "hammasharja"
+   ],
+   "pl": [
+    "szczoteczka do zebow"
+   ],
+   "cs": [
+    "zubni kartacek"
+   ]
+  },
+  "vitamin": {
+   "nl": [
+    "vitamine",
+    "vitamines"
+   ],
+   "de": [
+    "vitamin",
+    "vitamine"
+   ],
+   "fr": [
+    "vitamine",
+    "vitamines"
+   ],
+   "es": [
+    "vitamina",
+    "vitaminas"
+   ],
+   "it": [
+    "vitamina",
+    "vitamine"
+   ],
+   "pt": [
+    "vitamina",
+    "vitaminas"
+   ],
+   "sv": [
+    "vitamin",
+    "vitaminer"
+   ],
+   "da": [
+    "vitamin",
+    "vitaminer"
+   ],
+   "nb": [
+    "vitamin",
+    "vitaminer"
+   ],
+   "fi": [
+    "vitamiini",
+    "vitamiinit"
+   ],
+   "pl": [
+    "witamina",
+    "witaminy"
+   ],
+   "cs": [
+    "vitamin",
+    "vitaminy"
+   ]
+  },
+  "mushroom": {
+   "nl": [
+    "paddenstoel",
+    "paddenstoelen",
+    "champignon",
+    "champignons"
+   ],
+   "de": [
+    "pilz",
+    "pilze"
+   ],
+   "fr": [
+    "champignon",
+    "champignons"
+   ],
+   "es": [
+    "seta",
+    "setas",
+    "hongo",
+    "hongos"
+   ],
+   "it": [
+    "fungo",
+    "funghi"
+   ],
+   "pt": [
+    "cogumelo",
+    "cogumelos"
+   ],
+   "sv": [
+    "svamp",
+    "svampar"
+   ],
+   "da": [
+    "svamp",
+    "svampe"
+   ],
+   "nb": [
+    "sopp"
+   ],
+   "fi": [
+    "sieni",
+    "sienet"
+   ],
+   "pl": [
+    "grzyb",
+    "grzyby"
+   ],
+   "cs": [
+    "houba",
+    "houby"
+   ]
+  },
+  "dog": {
+   "nl": [
+    "hond",
+    "honden"
+   ],
+   "de": [
+    "hund",
+    "hunde"
+   ],
+   "fr": [
+    "chien",
+    "chiens"
+   ],
+   "es": [
+    "perro",
+    "perros"
+   ],
+   "it": [
+    "cane",
+    "cani"
+   ],
+   "pt": [
+    "cao",
+    "caes",
+    "cachorro"
+   ],
+   "sv": [
+    "hund",
+    "hundar"
+   ],
+   "da": [
+    "hund",
+    "hunde"
+   ],
+   "nb": [
+    "hund",
+    "hunder"
+   ],
+   "fi": [
+    "koira",
+    "koirat"
+   ],
+   "pl": [
+    "pies",
+    "psy"
+   ],
+   "cs": [
+    "pes",
+    "psi"
+   ]
+  },
+  "cat": {
+   "nl": [
+    "kat",
+    "katten"
+   ],
+   "de": [
+    "katze",
+    "katzen"
+   ],
+   "fr": [
+    "chat",
+    "chats"
+   ],
+   "es": [
+    "gato",
+    "gatos"
+   ],
+   "it": [
+    "gatto",
+    "gatti"
+   ],
+   "pt": [
+    "gato",
+    "gatos"
+   ],
+   "sv": [
+    "katt",
+    "katter"
+   ],
+   "da": [
+    "kat",
+    "katte"
+   ],
+   "nb": [
+    "katt",
+    "katter"
+   ],
+   "fi": [
+    "kissa",
+    "kissat"
+   ],
+   "pl": [
+    "kot",
+    "koty"
+   ],
+   "cs": [
+    "kocka",
+    "kocky"
+   ]
+  }
+ },
+ "exclude_en": [
+  "set",
+  "pack",
+  "piece",
+  "item",
+  "model",
+  "version",
+  "size",
+  "colour",
+  "color",
+  "type",
+  "style",
+  "edition",
+  "kit",
+  "bundle",
+  "gift",
+  "new",
+  "sale",
+  "free",
+  "box"
+ ],
+ "block": [
+  "*:aardolie",
+  "*:anilla",
+  "*:anker",
+  "*:arcon",
+  "*:argola",
+  "*:beet",
+  "*:bord",
+  "*:bulon",
+  "*:cafeier",
+  "*:cafeto",
+  "*:couche",
+  "*:cuchumbo",
+  "*:erdol",
+  "*:faten",
+  "*:gla",
+  "*:hanger",
+  "*:kaffebuske",
+  "*:kahvipensa",
+  "*:kava",
+  "*:kavovnik",
+  "*:kaw",
+  "*:kawowiec",
+  "*:kop",
+  "*:lat",
+  "*:loupe",
+  "*:okruh",
+  "*:petroleo",
+  "*:petrolio",
+  "*:puu",
+  "*:puut",
+  "*:raakaoljy",
+  "*:ratter",
+  "*:renga",
+  "*:sachet",
+  "*:safe",
+  "*:salek",
+  "*:schuhspanner",
+  "*:sointi",
+  "*:stol",
+  "*:taloor",
+  "*:tanido",
+  "*:torb",
+  "*:tute",
+  "da:las",
+  "da:te",
+  "de:ei",
+  "de:hose",
+  "de:ol",
+  "de:rock",
+  "de:winkel",
+  "es:te",
+  "fr:the",
+  "it:te",
+  "nb:las",
+  "nb:plugg",
+  "nb:te",
+  "nl:bank",
+  "nl:boor",
+  "nl:ei",
+  "nl:hek",
+  "nl:jas",
+  "nl:kabel",
+  "nl:lamp",
+  "nl:mes",
+  "nl:pan",
+  "nl:pet",
+  "nl:plug",
+  "nl:post",
+  "nl:rok",
+  "nl:slot",
+  "nl:spel",
+  "nl:trap",
+  "pl:stol",
+  "sv:las",
+  "sv:ol",
+  "sv:plugg",
+  "sv:spel",
+  "sv:te",
+  "*:maceta",
+  "*:casetta",
+  "*:casette",
+  "it:viti"
+ ]
+}

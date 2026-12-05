@@ -1,0 +1,165 @@
+generator client {
+    provider = "prisma-client-js"
+    binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String    @id @default(cuid())
+  email     String    @unique
+  name      String?
+  password  String
+  role      String    @default("user")
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  accounts  Account[]
+  sessions  Session[]
+
+  @@map("users")
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verificationtokens")
+}
+
+model Country {
+  id                        String          @id @default(cuid())
+  name                      String          @unique
+  code                      String          @unique
+  flagUrl                   String
+  businesses                Business[]
+  submissions               Submission[]
+  originalChangeRequests    ChangeRequest[] @relation("ChangeRequestOriginalCountry")
+  proposedChangeRequests    ChangeRequest[] @relation("ChangeRequestProposedCountry")
+
+  @@map("countries")
+}
+
+model Business {
+  id                String          @id @default(cuid())
+  name              String
+  countryId         String
+  lightningAccepted Boolean
+  website           String?
+  description       String?
+  status            String          @default("approved")
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
+  category          String?
+  country           Country         @relation(fields: [countryId], references: [id])
+  changeRequests    ChangeRequest[]
+
+  @@map("businesses")
+}
+
+model Submission {
+  id                String   @id @default(cuid())
+  name              String
+  countryId         String
+  lightningAccepted Boolean
+  website           String?
+  description       String?
+  submitterEmail    String?
+  status            String   @default("pending")
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  category          String?
+  country           Country  @relation(fields: [countryId], references: [id])
+
+  @@map("submissions")
+}
+
+model ChangeRequest {
+  id                String   @id @default(cuid())
+  businessId        String
+  requesterId       String?  // Optional for anonymous requests
+  reason            String   // Reason for the change request
+  status            String   @default("pending") // pending, approved, denied
+  requestType       String   @default("change") // change, deletion
+  
+  // Original business data (for comparison)
+  originalName              String
+  originalCountryId         String
+  originalLightningAccepted Boolean
+  originalWebsite           String?
+  originalDescription       String?
+  originalCategory          String?
+  
+  // Proposed changes
+  proposedName              String?
+  proposedCountryId         String?
+  proposedLightningAccepted Boolean?
+  proposedWebsite           String?
+  proposedDescription       String?
+  proposedCategory          String?
+  
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  approvedAt        DateTime?
+  approvedBy        String?  // Admin user ID who approved/denied
+  
+  // Relations
+  business          Business @relation(fields: [businessId], references: [id], onDelete: Cascade)
+  originalCountry   Country  @relation("ChangeRequestOriginalCountry", fields: [originalCountryId], references: [id])
+  proposedCountry   Country? @relation("ChangeRequestProposedCountry", fields: [proposedCountryId], references: [id])
+
+  @@map("change_requests")
+}
+
+/// First-party site stats (page views, searches, outbound clicks). Created by lib/stats-db.ts.
+model SiteEvent {
+  id      BigInt   @id @default(autoincrement())
+  ts      DateTime @default(now()) @db.Timestamptz(6)
+  kind    String
+  visitor String?
+  path    String?
+  ref     String?
+  country String?
+  q       String?
+  n       Int?
+  shop    String?
+  product String?
+  url     String?
+  aff     Boolean?
+
+  @@index([kind, ts])
+  @@map("site_events")
+}

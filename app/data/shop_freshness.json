@@ -1,0 +1,35 @@
+{
+ "generatedAt": "",
+ "shopsListed": 0,
+ "shopsWithProducts": 0,
+ "products": 0,
+ "buckets": {
+  "fresh": 0,
+  "aging": 0,
+  "stale": 0,
+  "empty": 0
+ },
+ "flagged": 0,
+ "byFlag": {
+  "stale": 0,
+  "drop": 0,
+  "errors": 0,
+  "zero": 0,
+  "empty": 0,
+  "undated": 0,
+  "noprice": 0,
+  "noimage": 0,
+  "partial": 0
+ },
+ "shopsNoProducts": 0,
+ "pricedShare": 0,
+ "stockShare": 0,
+ "thresholds": {
+  "freshH": 0,
+  "staleH": 0,
+  "dropShare": 0,
+  "baselineDays": 0,
+  "errorRun": 0
+ },
+ "flaggedShops": []
+}

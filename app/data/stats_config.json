@@ -1,0 +1,4 @@
+{
+  "tracking": true,
+  "note": "First-party stats (site_events table). Set tracking=false and redeploy to stop recording; the admin Stats page keeps showing stored data."
+}

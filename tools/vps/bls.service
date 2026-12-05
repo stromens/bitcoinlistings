@@ -1,0 +1,32 @@
+[Unit]
+Description=bitcoinlistings.org (Next.js standalone) on a VPS
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bls
+Group=bls
+# 'current' is a symlink to /srv/bls/releases/<release>; WorkingDirectory is resolved at (re)start
+WorkingDirectory=/srv/bls/current
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=HOSTNAME=127.0.0.1
+Environment=NEXT_TELEMETRY_DISABLED=1
+# Runtime secrets (DATABASE_URL, NEXTAUTH_SECRET, NEXTAUTH_URL, BOT_ADMIN_TOKEN, TRAVELPAYOUTS_TOKEN),
+# only if ever placed on the server by an approved process. '-' = optional.
+EnvironmentFile=-/etc/bls/env
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=bls
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+MemoryMax=2800M
+
+[Install]
+WantedBy=multi-user.target

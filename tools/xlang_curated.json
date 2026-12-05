@@ -1,0 +1,1028 @@
+{
+ "_doc": "Hand-checked additions for tools/build_xlang.py (shop and bitcoin terms Wiktionary lacks). concepts: English term -> language -> forms. exclude_en: English words never expanded (too many unrelated meanings). block: lang:form pairs never used. hint_only: lang:form pairs used only when the visitor's detected language is that language.",
+ "concepts": {
+  "hardware wallet": {
+   "es": [
+    "cartera de hardware",
+    "monedero de hardware",
+    "billetera de hardware",
+    "cartera fria",
+    "billetera fria"
+   ],
+   "fr": [
+    "portefeuille materiel",
+    "portefeuille physique"
+   ],
+   "it": [
+    "portafoglio hardware",
+    "portafoglio fisico"
+   ],
+   "pt": [
+    "carteira de hardware",
+    "carteira hardware",
+    "carteira fria"
+   ],
+   "nl": [
+    "hardware portemonnee",
+    "hardwareportemonnee"
+   ],
+   "sv": [
+    "hardvaruplanbok",
+    "hardvaruplanbocker"
+   ],
+   "cs": [
+    "hardwarova penezenka",
+    "hardwarove penezenky"
+   ],
+   "pl": [
+    "portfel sprzetowy",
+    "portfele sprzetowe"
+   ],
+   "tr": [
+    "donanim cuzdani"
+   ],
+   "ru": [
+    "аппаратный кошелек",
+    "аппаратный кошелёк"
+   ],
+   "id": [
+    "dompet perangkat keras"
+   ]
+  },
+  "gift card": {
+   "es": [
+    "tarjeta regalo",
+    "tarjetas regalo",
+    "tarjeta de regalo",
+    "tarjetas de regalo"
+   ],
+   "de": [
+    "gutschein",
+    "gutscheine",
+    "geschenkkarte",
+    "geschenkkarten",
+    "geschenkgutschein",
+    "geschenkgutscheine"
+   ],
+   "fr": [
+    "carte cadeau",
+    "cartes cadeaux",
+    "carte cadeaux",
+    "bon cadeau"
+   ],
+   "it": [
+    "buono regalo",
+    "buoni regalo",
+    "carta regalo",
+    "carte regalo"
+   ],
+   "pt": [
+    "cartao presente",
+    "cartoes presente",
+    "cartao de presente",
+    "vale presente"
+   ],
+   "nl": [
+    "cadeaukaart",
+    "cadeaukaarten",
+    "cadeaubon",
+    "cadeaubonnen"
+   ],
+   "sv": [
+    "presentkort"
+   ],
+   "cs": [
+    "darkova karta",
+    "darkove karty",
+    "darkovy poukaz",
+    "darkove poukazy"
+   ],
+   "pl": [
+    "karta podarunkowa",
+    "karty podarunkowe",
+    "bon podarunkowy",
+    "bony podarunkowe"
+   ],
+   "tr": [
+    "hediye karti",
+    "hediye kartlari"
+   ],
+   "ru": [
+    "подарочная карта",
+    "подарочные карты"
+   ],
+   "id": [
+    "kartu hadiah"
+   ],
+   "zh": [
+    "礼品卡"
+   ],
+   "ja": [
+    "ギフトカード"
+   ],
+   "ko": [
+    "기프트카드",
+    "상품권"
+   ]
+  },
+  "tshirt": {
+   "es": [
+    "camiseta",
+    "camisetas",
+    "playera",
+    "playeras",
+    "remera",
+    "remeras"
+   ],
+   "fr": [
+    "tee shirt",
+    "tee shirts"
+   ],
+   "it": [
+    "maglietta",
+    "magliette"
+   ],
+   "pt": [
+    "camiseta",
+    "camisetas"
+   ],
+   "sv": [
+    "tshirt"
+   ],
+   "cs": [
+    "tricko",
+    "tricka"
+   ],
+   "pl": [
+    "koszulka",
+    "koszulki"
+   ],
+   "nl": [
+    "tshirt"
+   ],
+   "de": [
+    "tshirt"
+   ]
+  },
+  "hoodie": {
+   "es": [
+    "sudadera",
+    "sudaderas"
+   ],
+   "de": [
+    "kapuzenpullover",
+    "kapuzenpulli"
+   ],
+   "fr": [
+    "sweat a capuche",
+    "sweats a capuche"
+   ],
+   "it": [
+    "felpa",
+    "felpe"
+   ],
+   "pt": [
+    "moletom",
+    "moletons",
+    "sweatshirt"
+   ],
+   "nl": [
+    "hoodie"
+   ],
+   "sv": [
+    "huvtroja",
+    "huvtrojor"
+   ],
+   "cs": [
+    "mikina",
+    "mikiny"
+   ],
+   "pl": [
+    "bluza",
+    "bluzy"
+   ]
+  },
+  "cap": {
+   "es": [
+    "gorra",
+    "gorras"
+   ],
+   "de": [
+    "mutze",
+    "mutzen",
+    "kappe",
+    "kappen"
+   ],
+   "fr": [
+    "casquette",
+    "casquettes"
+   ],
+   "it": [
+    "cappellino",
+    "cappellini"
+   ],
+   "pt": [
+    "bone",
+    "bones"
+   ],
+   "nl": [
+    "pet",
+    "petten"
+   ],
+   "sv": [
+    "keps",
+    "kepsar"
+   ],
+   "cs": [
+    "ksiltovka",
+    "ksiltovky"
+   ],
+   "pl": [
+    "czapka",
+    "czapki"
+   ]
+  },
+  "headphones": {
+   "es": [
+    "auriculares",
+    "audifonos",
+    "cascos"
+   ],
+   "de": [
+    "kopfhorer"
+   ],
+   "fr": [
+    "casque audio",
+    "ecouteurs"
+   ],
+   "it": [
+    "cuffie"
+   ],
+   "pt": [
+    "fones de ouvido",
+    "auscultadores"
+   ],
+   "nl": [
+    "koptelefoon",
+    "koptelefoons"
+   ],
+   "sv": [
+    "horlurar"
+   ],
+   "cs": [
+    "sluchatka"
+   ],
+   "pl": [
+    "sluchawki"
+   ]
+  },
+  "socks": {
+   "es": [
+    "calcetines",
+    "calcetin",
+    "medias"
+   ],
+   "de": [
+    "socken",
+    "socke"
+   ],
+   "fr": [
+    "chaussettes",
+    "chaussette"
+   ],
+   "it": [
+    "calzini",
+    "calze"
+   ],
+   "pt": [
+    "meias",
+    "meia"
+   ],
+   "nl": [
+    "sokken",
+    "sok"
+   ],
+   "sv": [
+    "strumpor",
+    "strumpa",
+    "sockor"
+   ],
+   "cs": [
+    "ponozky",
+    "ponozka"
+   ],
+   "pl": [
+    "skarpetki",
+    "skarpety",
+    "skarpetka"
+   ]
+  },
+  "fish": {
+   "es": [
+    "pescado",
+    "pescados",
+    "pez",
+    "peces"
+   ],
+   "pt": [
+    "peixe",
+    "peixes",
+    "pescado"
+   ],
+   "it": [
+    "pesce",
+    "pesci"
+   ],
+   "fr": [
+    "poisson",
+    "poissons"
+   ],
+   "de": [
+    "fisch",
+    "fische"
+   ],
+   "nl": [
+    "vis"
+   ],
+   "sv": [
+    "fisk",
+    "fiskar"
+   ],
+   "cs": [
+    "ryba",
+    "ryby"
+   ],
+   "pl": [
+    "ryba",
+    "ryby"
+   ]
+  },
+  "seed phrase": {
+   "es": [
+    "frase semilla"
+   ],
+   "de": [
+    "seed phrase"
+   ],
+   "pt": [
+    "frase semente"
+   ],
+   "it": [
+    "frase seme"
+   ]
+  },
+  "miner": {
+   "es": [
+    "minero",
+    "mineros"
+   ],
+   "de": [
+    "miner"
+   ],
+   "pt": [
+    "minerador",
+    "mineradores"
+   ],
+   "it": [
+    "miner"
+   ],
+   "pl": [
+    "koparka",
+    "koparki"
+   ]
+  },
+  "book": {
+   "es": [
+    "libro",
+    "libros"
+   ],
+   "pt": [
+    "livro",
+    "livros"
+   ],
+   "it": [
+    "libro",
+    "libri"
+   ],
+   "fr": [
+    "livre",
+    "livres"
+   ],
+   "de": [
+    "buch",
+    "bucher"
+   ],
+   "nl": [
+    "boek",
+    "boeken"
+   ],
+   "sv": [
+    "bok",
+    "bocker"
+   ],
+   "cs": [
+    "kniha",
+    "knihy"
+   ],
+   "pl": [
+    "ksiazka",
+    "ksiazki"
+   ]
+  },
+  "shoe": {
+   "es": [
+    "zapato",
+    "zapatos",
+    "calzado"
+   ],
+   "pt": [
+    "sapato",
+    "sapatos",
+    "calcado"
+   ],
+   "it": [
+    "scarpa",
+    "scarpe"
+   ],
+   "fr": [
+    "chaussure",
+    "chaussures"
+   ],
+   "de": [
+    "schuh",
+    "schuhe"
+   ],
+   "nl": [
+    "schoen",
+    "schoenen"
+   ],
+   "sv": [
+    "sko",
+    "skor"
+   ],
+   "cs": [
+    "bota",
+    "boty",
+    "obuv"
+   ],
+   "pl": [
+    "but",
+    "buty",
+    "obuwie"
+   ]
+  },
+  "coffee": {
+   "es": [
+    "cafe"
+   ],
+   "pt": [
+    "cafe"
+   ],
+   "it": [
+    "caffe"
+   ],
+   "fr": [
+    "cafe"
+   ],
+   "de": [
+    "kaffee"
+   ],
+   "nl": [
+    "koffie"
+   ],
+   "sv": [
+    "kaffe"
+   ],
+   "cs": [
+    "kava"
+   ],
+   "pl": [
+    "kawa"
+   ]
+  },
+  "wine": {
+   "es": [
+    "vino",
+    "vinos"
+   ],
+   "it": [
+    "vino",
+    "vini"
+   ],
+   "pt": [
+    "vinho",
+    "vinhos"
+   ],
+   "fr": [
+    "vin",
+    "vins"
+   ],
+   "de": [
+    "wein",
+    "weine"
+   ],
+   "nl": [
+    "wijn",
+    "wijnen"
+   ],
+   "sv": [
+    "vin",
+    "viner"
+   ],
+   "cs": [
+    "vino"
+   ],
+   "pl": [
+    "wino",
+    "wina"
+   ]
+  },
+  "cheese": {
+   "es": [
+    "queso",
+    "quesos"
+   ],
+   "pt": [
+    "queijo",
+    "queijos"
+   ],
+   "it": [
+    "formaggio",
+    "formaggi"
+   ],
+   "fr": [
+    "fromage",
+    "fromages"
+   ],
+   "de": [
+    "kase"
+   ],
+   "nl": [
+    "kaas",
+    "kazen"
+   ],
+   "sv": [
+    "ost",
+    "ostar"
+   ],
+   "cs": [
+    "syr",
+    "syry"
+   ],
+   "pl": [
+    "ser",
+    "sery"
+   ]
+  },
+  "honey": {
+   "es": [
+    "miel"
+   ],
+   "pt": [
+    "mel"
+   ],
+   "it": [
+    "miele"
+   ],
+   "fr": [
+    "miel"
+   ],
+   "de": [
+    "honig"
+   ],
+   "nl": [
+    "honing"
+   ],
+   "sv": [
+    "honung"
+   ],
+   "cs": [
+    "med"
+   ],
+   "pl": [
+    "miod"
+   ]
+  },
+  "watch": {
+   "es": [
+    "reloj",
+    "relojes"
+   ],
+   "pt": [
+    "relogio",
+    "relogios"
+   ],
+   "it": [
+    "orologio",
+    "orologi"
+   ],
+   "fr": [
+    "montre",
+    "montres"
+   ],
+   "de": [
+    "uhr",
+    "uhren",
+    "armbanduhr"
+   ],
+   "nl": [
+    "horloge",
+    "horloges"
+   ],
+   "sv": [
+    "klocka",
+    "klockor",
+    "armbandsur"
+   ],
+   "cs": [
+    "hodinky"
+   ],
+   "pl": [
+    "zegarek",
+    "zegarki"
+   ]
+  },
+  "chocolate": {
+   "it": [
+    "cioccolato",
+    "cioccolata"
+   ],
+   "fr": [
+    "chocolat",
+    "chocolats"
+   ],
+   "de": [
+    "schokolade"
+   ],
+   "nl": [
+    "chocolade"
+   ],
+   "sv": [
+    "choklad"
+   ],
+   "cs": [
+    "cokolada"
+   ],
+   "pl": [
+    "czekolada",
+    "czekolady"
+   ]
+  },
+  "tea": {
+   "es": [
+    "te"
+   ],
+   "fr": [
+    "the"
+   ],
+   "it": [
+    "te"
+   ],
+   "pt": [
+    "cha"
+   ],
+   "de": [
+    "tee"
+   ],
+   "nl": [
+    "thee"
+   ],
+   "sv": [
+    "te"
+   ],
+   "cs": [
+    "caj"
+   ],
+   "pl": [
+    "herbata"
+   ]
+  },
+  "beer": {
+   "es": [
+    "cerveza",
+    "cervezas"
+   ],
+   "pt": [
+    "cerveja",
+    "cervejas"
+   ],
+   "it": [
+    "birra",
+    "birre"
+   ],
+   "fr": [
+    "biere",
+    "bieres"
+   ],
+   "de": [
+    "bier",
+    "biere"
+   ],
+   "nl": [
+    "bier"
+   ],
+   "sv": [
+    "ol"
+   ],
+   "cs": [
+    "pivo"
+   ],
+   "pl": [
+    "piwo",
+    "piwa"
+   ]
+  },
+  "dress": {
+   "es": [
+    "vestido",
+    "vestidos"
+   ],
+   "pt": [
+    "vestido",
+    "vestidos"
+   ],
+   "it": [
+    "vestito",
+    "abito"
+   ],
+   "fr": [
+    "robe",
+    "robes"
+   ],
+   "de": [
+    "kleid",
+    "kleider"
+   ],
+   "nl": [
+    "jurk",
+    "jurken"
+   ],
+   "sv": [
+    "klanning",
+    "klanningar"
+   ],
+   "cs": [
+    "saty"
+   ],
+   "pl": [
+    "sukienka",
+    "sukienki"
+   ]
+  },
+  "bag": {
+   "es": [
+    "bolso",
+    "bolsos",
+    "bolsa"
+   ],
+   "pt": [
+    "bolsa",
+    "bolsas"
+   ],
+   "it": [
+    "borsa",
+    "borse"
+   ],
+   "fr": [
+    "sac",
+    "sacs"
+   ],
+   "de": [
+    "tasche",
+    "taschen"
+   ],
+   "nl": [
+    "tas",
+    "tassen"
+   ],
+   "sv": [
+    "vaska",
+    "vaskor"
+   ],
+   "cs": [
+    "taska",
+    "tasky"
+   ],
+   "pl": [
+    "torba",
+    "torebka",
+    "torby"
+   ]
+  },
+  "laptop": {
+   "es": [
+    "portatil",
+    "ordenador portatil",
+    "computadora portatil"
+   ],
+   "fr": [
+    "ordinateur portable"
+   ],
+   "it": [
+    "portatile",
+    "computer portatile"
+   ],
+   "pt": [
+    "notebook",
+    "computador portatil"
+   ],
+   "sv": [
+    "barbar dator"
+   ],
+   "cs": [
+    "notebook"
+   ],
+   "pl": [
+    "laptop"
+   ]
+  },
+  "phone": {
+   "es": [
+    "telefono",
+    "movil",
+    "celular"
+   ],
+   "fr": [
+    "telephone",
+    "portable"
+   ],
+   "it": [
+    "telefono",
+    "cellulare"
+   ],
+   "pt": [
+    "telefone",
+    "celular",
+    "telemovel"
+   ],
+   "de": [
+    "handy",
+    "telefon"
+   ],
+   "nl": [
+    "telefoon"
+   ],
+   "sv": [
+    "telefon",
+    "mobiltelefon"
+   ],
+   "cs": [
+    "telefon",
+    "mobil"
+   ],
+   "pl": [
+    "telefon",
+    "komorka"
+   ]
+  }
+ },
+ "exclude_en": [
+  "case",
+  "set",
+  "light",
+  "pack",
+  "kit",
+  "foil",
+  "commander",
+  "edition",
+  "master",
+  "legend",
+  "secret",
+  "day",
+  "era",
+  "lair",
+  "art",
+  "frame",
+  "wall",
+  "pro",
+  "dial",
+  "piece",
+  "line",
+  "mode",
+  "type",
+  "part",
+  "point",
+  "base",
+  "plus",
+  "power",
+  "cover",
+  "box",
+  "top",
+  "back",
+  "side",
+  "order",
+  "number",
+  "size",
+  "style",
+  "deal",
+  "item",
+  "unit",
+  "range",
+  "series",
+  "model",
+  "version",
+  "standard",
+  "lot",
+  "match",
+  "spring",
+  "fall",
+  "bar",
+  "club",
+  "star",
+  "sun",
+  "key",
+  "lock",
+  "pin",
+  "plate",
+  "seal",
+  "bank",
+  "bill",
+  "note",
+  "card",
+  "deck",
+  "board",
+  "table",
+  "chair",
+  "film",
+  "screen",
+  "print",
+  "press",
+  "mark",
+  "sign",
+  "stamp",
+  "check",
+  "trade",
+  "market",
+  "store",
+  "shop",
+  "sale",
+  "gift",
+  "present",
+  "will",
+  "can",
+  "may",
+  "post",
+  "mail",
+  "net",
+  "web",
+  "page",
+  "site",
+  "file",
+  "record",
+  "tape",
+  "disk",
+  "disc",
+  "chip",
+  "block",
+  "chain",
+  "node",
+  "coin",
+  "token",
+  "seed",
+  "mine",
+  "miner",
+  "rig",
+  "pool"
+ ],
+ "block": [
+  "es:tinto",
+  "es:tinta",
+  "es:tintos",
+  "it:cipolla",
+  "it:cipolle",
+  "es:fono",
+  "es:fonos",
+  "it:fono",
+  "it:foni",
+  "es:traje",
+  "pt:traje",
+  "es:veste",
+  "es:caso",
+  "de:fall",
+  "sv:fall",
+  "es:pan",
+  "pl:but",
+  "pt:bone",
+  "nl:pet",
+  "es:te",
+  "it:te",
+  "sv:te",
+  "fr:the",
+  "sv:ol",
+  "cs:med",
+  "es:media",
+  "es:medias",
+  "fr:portable",
+  "pt:notebook",
+  "cs:notebook",
+  "cs:mobil",
+  "fr:robe",
+  "nl:tas",
+  "fr:sac",
+  "es:bolsa",
+  "pt:bolsa"
+ ],
+ "hint_only": [
+  "pt:meia"
+ ]
+}

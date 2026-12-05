@@ -1,0 +1,40 @@
+# bitcoinlistings.org on a VPS (Caddy 2)
+# STAGE 1 (now, before DNS points here): serve plain HTTP on port 80 for any host,
+# including requests with Host: bitcoinlistings.org sent to the server's IP address over http.
+{
+	# No automatic HTTPS / no redirects to HTTPS until DNS points here.
+	auto_https off
+}
+
+:80 {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+	log {
+		output file /var/log/caddy/access.log {
+			roll_size 20MiB
+			roll_keep 5
+		}
+	}
+}
+
+# STAGE 2 (cut-over, after the A/AAAA records for bitcoinlistings.org + www point here):
+#   1. remove the 'auto_https off' line above and the ':80' site block,
+#   2. uncomment the two blocks below,
+#   3. sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
+# Caddy then obtains and renews Let's Encrypt/ZeroSSL certificates automatically.
+# If Cloudflare proxies the domain, set SSL mode to Full (strict) once the cert is issued.
+#
+# www.bitcoinlistings.org {
+# 	redir https://bitcoinlistings.org{uri} permanent
+# }
+#
+# bitcoinlistings.org {
+# 	encode zstd gzip
+# 	reverse_proxy 127.0.0.1:3000
+# 	log {
+# 		output file /var/log/caddy/access.log {
+# 			roll_size 20MiB
+# 			roll_keep 5
+# 		}
+# 	}
+# }

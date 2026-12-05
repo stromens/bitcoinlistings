@@ -1,0 +1,33 @@
+[Unit]
+Description=bitcoinlistings.org Next.js standalone instance on port %i (a VPS)
+After=network-online.target
+Wants=network-online.target
+PartOf=bls.target
+
+[Service]
+Type=simple
+User=bls
+Group=bls
+# 'current' is a symlink to /srv/bls/releases/<release>; resolved at (re)start
+WorkingDirectory=/srv/bls/current
+Environment=NODE_ENV=production
+Environment=PORT=%i
+Environment=HOSTNAME=127.0.0.1
+Environment=NEXT_TELEMETRY_DISABLED=1
+Environment=NODE_OPTIONS=--max-old-space-size=1024
+# Runtime secrets copied from the Vercel prod project (root:bls 0640). Never print.
+EnvironmentFile=-/etc/bls/env
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=bls-%i
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+MemoryMax=1500M
+
+[Install]
+WantedBy=bls.target

@@ -1,0 +1,17 @@
+{
+ "builtAt": "",
+ "stats": {
+  "products": 0,
+  "mappedCountries": 0,
+  "mappedRegionsOnly": 0,
+  "mappedAny": 0,
+  "other": 0,
+  "countryTiles": 0,
+  "regionTiles": 0,
+  "pctMapped": 0,
+  "pctWithCountry": 0
+ },
+ "places": [],
+ "gb": [],
+ "days": []
+}

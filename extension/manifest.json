@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Bitcoin Listings shop badge (prototype)",
+  "version": "0.1.0",
+  "description": "Shows a small badge on shops listed on bitcoinlistings.org, linking to the shop's bitcoinlistings.org page.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["shops.json"], "matches": ["http://*/*", "https://*/*"] }
+  ],
+  "icons": { "48": "icon48.png", "128": "icon128.png" }
+}

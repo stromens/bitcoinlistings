@@ -1,0 +1,22 @@
+{
+  "alts": {
+    "ULN": [
+      "UBN"
+    ],
+    "VVI": [
+      "SRZ"
+    ],
+    "PBM": [
+      "ORG"
+    ],
+    "APW": [
+      "FGI"
+    ]
+  },
+  "canon": {
+    "UBN": "ULN",
+    "SRZ": "VVI",
+    "ORG": "PBM",
+    "FGI": "APW"
+  }
+}

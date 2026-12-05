@@ -1,0 +1,34 @@
+#!/bin/bash
+# Rolling restart of the two bitcoinlistings Node instances (bls@3000, bls@3001) behind nginx,
+# then purge the nginx microcache so the new release is served immediately.
+# Never restarts both instances at the same time. Refuses to bounce one unless the sibling
+# is already serving 200, so a deploy cannot take the site down.
+set -u
+healthy() {
+  curl -s -o /dev/null -w "%{http_code}" --max-time 3 -H "Host: bitcoinlistings.org" "http://127.0.0.1:$1/" || echo none
+}
+wait_ready() {
+  local port=$1 c=none
+  for n in $(seq 1 40); do
+    c=$(healthy "$port")
+    if [ "$c" = 200 ]; then
+      echo "bls@$port -> 200"
+      return 0
+    fi
+    sleep 1
+  done
+  echo "bls@$port -> ${c} (not ready)" >&2
+  return 1
+}
+
+for i in 3000 3001; do
+  if [ "$i" = 3000 ]; then other=3001; else other=3000; fi
+  sib=$(healthy "$other")
+  if [ "$sib" != 200 ]; then
+    echo "sibling bls@$other is ${sib}, not 200; refusing to restart bls@$i (would cause downtime)" >&2
+    exit 1
+  fi
+  sudo systemctl restart "bls@$i"
+  wait_ready "$i" || exit 1
+done
+if [ -d /var/cache/nginx/bls ]; then sudo find /var/cache/nginx/bls -mindepth 1 -delete 2>/dev/null || true; fi

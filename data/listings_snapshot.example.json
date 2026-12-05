@@ -1,0 +1,37 @@
+{
+  "fetchedAt": "2026-01-01",
+  "businesses": [
+    {
+      "id": "example-shop-1",
+      "name": "Example Coffee",
+      "website": "https://example.com/",
+      "description": "Coffee beans.",
+      "category": "Food & Beverages",
+      "lightningAccepted": true,
+      "status": "approved",
+      "country": {
+        "id": "ww",
+        "name": "Worldwide",
+        "code": "WW",
+        "flagUrl": ""
+      }
+    },
+    {
+      "id": "example-shop-2",
+      "name": "Example Hardware",
+      "website": "https://example.org/",
+      "description": "Tools and parts.",
+      "category": "Shopping",
+      "lightningAccepted": false,
+      "status": "approved",
+      "country": {
+        "id": "ww",
+        "name": "Worldwide",
+        "code": "WW",
+        "flagUrl": ""
+      }
+    }
+  ],
+  "countries": [],
+  "pagination": {}
+}

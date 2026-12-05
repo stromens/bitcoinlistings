@@ -1,0 +1,6 @@
+# Monthly DB-IP Lite country database refresh for nginx GeoIP2 (visitor country).
+# Runs 04:17 UTC on the 3rd of each month (DB-IP publishes the new monthly file on the 1st).
+# Script: /usr/local/sbin/bls-dbip-refresh (repo: tools/vps/dbip-refresh.sh). Keeps the old file if the download fails.
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+17 4 3 * * root /usr/local/sbin/bls-dbip-refresh >> /var/log/bls-dbip-refresh.log 2>&1

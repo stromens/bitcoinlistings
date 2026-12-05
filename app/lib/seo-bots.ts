@@ -1,0 +1,2 @@
+/** Crawlers and link-preview bots: always served the English page (no IP or cookie based language). */
+export const BOT_UA_RE = /bot|crawl|spider|slurp|googlebot|google-inspectiontool|googleother|adsbot|mediapartners|storebot|bingpreview|duckduckgo|yandex|baidu|applebot|petalbot|ahrefs|semrush|mj12|dotbot|facebookexternalhit|facebot|twitterbot|linkedinbot|slackbot|whatsapp|telegrambot|discordbot|embedly|pinterest|gptbot|chatgpt|oai-searchbot|claudebot|anthropic|perplexity|ccbot|bytespider|amazonbot|cohere|youbot|lighthouse|pagespeed/i

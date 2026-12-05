@@ -1,0 +1,7 @@
+[Unit]
+Description=bitcoinlistings.org Next.js instances (ports 3000 + 3001)
+Wants=bls@3000.service bls@3001.service
+After=network-online.target
+
+[Install]
+WantedBy=multi-user.target

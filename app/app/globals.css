@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 33% 96%;
+    --foreground: 30 14% 10%;
+    --card: 40 50% 99%;
+    --card-foreground: 30 14% 10%;
+    --popover: 40 50% 99%;
+    --popover-foreground: 30 14% 10%;
+    --primary: 33 93% 53%;
+    --primary-foreground: 30 20% 10%;
+    --secondary: 36 20% 93%;
+    --secondary-foreground: 30 14% 16%;
+    --muted: 36 20% 92%;
+    --muted-foreground: 30 8% 38%;
+    --accent: 33 90% 94%;
+    --accent-foreground: 30 14% 12%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 32 16% 86%;
+    --input: 32 16% 86%;
+    --ring: 33 93% 53%;
+    --radius: 0.85rem;
+  }
+
+  .dark {
+    --background: 30 10% 7%;
+    --foreground: 36 20% 96%;
+    --card: 30 10% 11%;
+    --card-foreground: 36 20% 96%;
+    --popover: 30 10% 12%;
+    --popover-foreground: 36 20% 96%;
+    --primary: 33 93% 53%;
+    --primary-foreground: 30 20% 10%;
+    --secondary: 30 8% 16%;
+    --secondary-foreground: 36 20% 96%;
+    --muted: 30 8% 16%;
+    --muted-foreground: 30 8% 65%;
+    --accent: 30 12% 16%;
+    --accent-foreground: 36 20% 96%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 8% 20%;
+    --input: 30 8% 20%;
+    --ring: 33 93% 53%;
+  }
+
+  .dim {
+    --background: 211 100% 15%;
+    --foreground: 0 0% 100%;
+    --card: 211 100% 10%;
+    --card-foreground: 0 0% 100%;
+    --popover: 211 100% 15%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 33 93% 53%;
+    --primary-foreground: 30 20% 10%;
+    --secondary: 211 100% 22%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 211 100% 20%;
+    --muted-foreground: 0 0% 85%;
+    --accent: 211 100% 22%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 211 100% 25%;
+    --input: 211 100% 20%;
+    --ring: 33 93% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .line-clamp-3 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+}
+
+.hero-glow {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% -10%, hsl(33 93% 53% / 0.22), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 100% 0%, hsl(33 80% 50% / 0.10), transparent 45%),
+    radial-gradient(ellipse 40% 30% at 0% 20%, hsl(28 70% 50% / 0.08), transparent 40%);
+}
+.dark .hero-glow,
+.dim .hero-glow {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% -10%, hsl(33 93% 53% / 0.18), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 100% 0%, hsl(33 80% 50% / 0.08), transparent 45%);
+}
+
+/* Flights Explore: map is the viewport; hide site footer while exploring. */
+body.flights-explore-full {
+  overflow: hidden;
+}
+body.flights-explore-full footer {
+  display: none;
+}
+
+/* Explore mobile: keep the map tappable above the bottom sheet; offset MapLibre controls. */
+.flights-explore-shell .maplibregl-ctrl-top-right {
+  top: calc(var(--explore-form-h, 3.5rem) + 4px);
+  right: 8px;
+}
+@media (max-width: 639px) {
+  .flights-explore-shell .maplibregl-ctrl-bottom-right,
+  .flights-explore-shell .maplibregl-ctrl-bottom-left {
+    bottom: auto;
+    display: none;
+  }
+}
+
+/* Desktop Explore: 300px rail, map fills the rest. */
+.flights-explore-shell { display: flex; flex-direction: row; }
+.explore-rail-form select,
+.explore-rail-form button { max-width: 100%; }
+@media (min-width: 640px) {
+  .flights-explore-shell .maplibregl-ctrl-top-right { top: 8px; }
+}
+
+/* Dynamic viewport: keep the explore shell out from under mobile browser chrome. */
+.flights-explore-shell {
+  height: calc(var(--app-dvh, 100dvh) - var(--explore-header-inset, 0px));
+  max-height: calc(var(--app-dvh, 100dvh) - var(--explore-header-inset, 0px));
+}
+
+/* Desktop rail: trip / pax / cabin stay on one 300px row. */
+.explore-rail-form .explore-row1 {
+  gap: 4px;
+  margin-bottom: 8px;
+  flex-wrap: nowrap;
+}
+.explore-rail-form .explore-row1 > select,
+.explore-rail-form .explore-row1 > button {
+  height: 32px;
+  padding: 0 2px 0 8px;
+  font-size: 12px;
+  line-height: 30px;
+  min-width: 0;
+  flex: 0 1 auto;
+  max-width: none;
+  white-space: nowrap;
+  field-sizing: content;
+}
+.explore-rail-form .explore-row1 > button { flex: 0 0 auto; padding-right: 8px; }
+.explore-rail-form .explore-row1 > button svg { width: 14px; height: 14px; }
